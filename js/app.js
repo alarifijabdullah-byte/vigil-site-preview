@@ -5,6 +5,7 @@
   var d = document, root = d.documentElement, V = window.VIGIL = window.VIGIL || {};
   var $ = function (s, p) { return (p || d).querySelector(s); }, $$ = function (s, p) { return [].slice.call((p || d).querySelectorAll(s)); };
   var motion = root.classList.contains('motion');
+  var fine = matchMedia('(hover:hover) and (pointer:fine)').matches, narrow = matchMedia('(max-width:899px)');
 
   /* ---- menu ---- */
   var mb = $('.menu-btn'), menu = $('#menu');
@@ -19,27 +20,33 @@
     matchMedia('(min-width:1100px)').addEventListener('change', function (e) { if (e.matches) setMenu(false); });
   }
 
-  /* ---- services: one open at a time; the picture beside the list follows the open row ---- */
-  var rows = $$('.svc'), figs = $$('.svc-fig'), cur = $('#svc-cur'), narrow = matchMedia('(max-width:899px)');
-  function show(i) {
-    figs.forEach(function (f, n) {
-      if (n === i) { f.classList.remove('out'); f.classList.add('on'); }
-      else if (f.classList.contains('on')) { f.classList.remove('on'); f.classList.add('out'); setTimeout(function () { f.classList.remove('out'); }, 750); }
-    });
-  }
+  /* ---- services: rows open one at a time; over closed rows a picture follows the pointer ---- */
+  var rows = $$('.svc'), peek = $('#svc-peek'), peekImgs = peek ? $$('img', peek) : [];
   function select(i, user) {
     rows.forEach(function (r, n) { var on = n === i; r.classList.toggle('open', on); $('.svc-btn', r).setAttribute('aria-expanded', on ? 'true' : 'false'); });
-    V.active = i; if (cur && i >= 0) cur.textContent = $('.svc-num', rows[i]).textContent;
-    if (i >= 0) show(i);
-    if (user && narrow.matches && i >= 0) setTimeout(function () { var r = rows[i].getBoundingClientRect(); if (r.top < 70 || r.top > innerHeight * .5) scrollTo({ top: scrollY + r.top - 84, behavior: motion ? 'smooth' : 'auto' }); }, 520);
+    V.active = i; if (peek) peek.classList.remove('on');
+    if (user && i >= 0) setTimeout(function () { var r = rows[i].getBoundingClientRect(); if (r.top < 80 || r.top > innerHeight * .45) scrollTo({ top: scrollY + r.top - 96, behavior: motion ? 'smooth' : 'auto' }); }, 560);
   }
   if (rows.length) {
-    rows.forEach(function (r, i) {
-      var b = $('.svc-btn', r);
-      b.addEventListener('click', function () { select(r.classList.contains('open') && narrow.matches ? -1 : i, true); });
-      if (matchMedia('(hover:hover) and (pointer:fine)').matches) b.addEventListener('pointerenter', function () { if (!narrow.matches) select(i); });
-    });
+    rows.forEach(function (r, i) { $('.svc-btn', r).addEventListener('click', function () { select(r.classList.contains('open') ? -1 : i, true); }); });
     select(0);
+    if (peek && fine) {
+      var px = 0, py = 0, tx = 0, ty = 0, raf = 0, shown = -1;
+      var tick = function () { px += (tx - px) * .16; py += (ty - py) * .16; peek.style.transform = 'translate(' + px.toFixed(1) + 'px,' + py.toFixed(1) + 'px) rotate(' + ((tx - px) * .03).toFixed(2) + 'deg)'; raf = Math.abs(tx - px) + Math.abs(ty - py) > .3 ? requestAnimationFrame(tick) : 0; };
+      rows.forEach(function (r, i) {
+        var b = $('.svc-btn', r);
+        b.addEventListener('pointermove', function (e) {
+          if (narrow.matches || r.classList.contains('open')) { peek.classList.remove('on'); return; }
+          var w = peek.offsetWidth, h = peek.offsetHeight;
+          tx = Math.max(12, Math.min(innerWidth - w - 12, e.clientX - w / 2 + (root.dir === 'rtl' ? -1 : 1) * 190)); ty = Math.max(12, Math.min(innerHeight - h - 12, e.clientY - h / 2));
+          if (shown !== i) { shown = i; peekImgs.forEach(function (im, n) { if (n === i && !im.src) im.src = im.dataset.src; im.classList.toggle('on', n === i); }); }
+          if (!peek.classList.contains('on')) { px = tx; py = ty; peek.classList.add('on'); }
+          if (!raf) raf = requestAnimationFrame(tick);
+        });
+        b.addEventListener('pointerleave', function () { peek.classList.remove('on'); });
+      });
+      addEventListener('scroll', function () { peek.classList.remove('on'); }, { passive: true });
+    }
   }
 
   /* ---- work details ---- */
@@ -52,27 +59,29 @@
     dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
   });
 
-  /* ---- reveals: lines rise into place, then stay ---- */
-  var hero = $('.hero'), top = $('#header');
+  /* ---- reveals: lines rise out of their masks, then stay ---- */
+  var hero = $('.hero'), top = $('#header'), wordsEl = $$('.state .w');
   if (hero && 'IntersectionObserver' in window) new IntersectionObserver(function (e) { top.classList.toggle('past', !e[0].isIntersecting); }, { rootMargin: '-35% 0px 0px 0px' }).observe(hero);
   else if (top) top.classList.add('past');
   if (hero) requestAnimationFrame(function () { requestAnimationFrame(function () { hero.classList.add('in'); }); });
   if (motion && 'IntersectionObserver' in window) {
-    $$('.traits li,.steps li,.sec-sub,.con-sub,.contact .acts,.foot-tag').forEach(function (el, i) { el.classList.add('rv'); el.style.transitionDelay = (i % 4) * 90 + 'ms'; });
-    var io = new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { rootMargin: '0px 0px -12% 0px', threshold: .12 });
+    $$('.traits li,.steps li,.sec-sub,.con-sub,.contact .acts,.foot-tag,.svc').forEach(function (el, i) { el.classList.add('rv'); el.style.transitionDelay = (i % 4) * 80 + 'ms'; });
+    var io = new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { rootMargin: '0px 0px -10% 0px', threshold: .1 });
     $$('.sec-head h2,.contact h2,.tile,.rv').forEach(function (el) { io.observe(el); });
-    var lo = new IntersectionObserver(function (es) { es.forEach(function (x) { x.target.classList.toggle('on', x.isIntersecting || x.boundingClientRect.top < 0); }); }, { rootMargin: '0px 0px -34% 0px' });
-    $$('.sl').forEach(function (el) { lo.observe(el); });
-  } else { $$('.sl').forEach(function (el) { el.classList.add('on'); }); }
+  }
 
-  /* ---- scroll-linked motion (GSAP): the opening hands over to the page, images drift inside their frames ---- */
+  /* ---- scroll-linked motion (GSAP): the opening hands over to the page; the statement lights up word by word ---- */
   function scrollFx() {
-    var G = window.gsap, ST = window.ScrollTrigger; if (!motion || !G || !ST || !hero) return;
+    var G = window.gsap, ST = window.ScrollTrigger;
+    if (!motion || !G || !ST) { wordsEl.forEach(function (w) { w.classList.add('on'); }); return; }
     G.registerPlugin(ST);
-    G.to('.hero-stage', { yPercent: 9, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: .4 } });
-    G.to('.hero-copy', { yPercent: -18, opacity: .0, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom 35%', scrub: .4 } });
+    if (hero) {
+      ST.create({ trigger: hero, start: 'top top', end: 'bottom top', onUpdate: function (s) { dispatchEvent(new CustomEvent('vigil:hero', { detail: s.progress })); } });
+      G.to('.hero-copy', { yPercent: -22, opacity: 0, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom 40%', scrub: .4 } });
+    }
+    if (wordsEl.length) ST.create({ trigger: '.state', start: 'top 82%', end: 'bottom 48%', onUpdate: function (s) { var n = Math.round(s.progress * wordsEl.length); wordsEl.forEach(function (w, i) { w.classList.toggle('on', i < n); }); } });
     $$('.tile-img img').forEach(function (img) { G.fromTo(img, { yPercent: -5, scale: 1.1 }, { yPercent: 5, scale: 1.1, ease: 'none', scrollTrigger: { trigger: img.parentNode, start: 'top bottom', end: 'bottom top', scrub: .5 } }); });
-    G.fromTo('.contact', { scale: .94 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: '.contact', start: 'top bottom', end: 'top 30%', scrub: .5 } });
+    $$('.step-n').forEach(function (n, i) { G.fromTo(n, { yPercent: 28 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: n, start: 'top 96%', end: 'top 55%', scrub: .5 + i * .1 } }); });
     addEventListener('load', function () { ST.refresh(); });
   }
   scrollFx();

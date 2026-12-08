@@ -254,7 +254,9 @@ h1{font-size:clamp(46px,5.7vw,108px);line-height:1.24}
   body{font-size:16px}
   .sec-head{grid-template-columns:minmax(0,1fr);row-gap:14px}
   .hero{padding-block-start:96px}
-  .hero-copy{grid-template-columns:minmax(0,1fr);gap:14px;margin-block-start:clamp(180px,30svh,330px)}
+  /* phones and tablets: the opening is as tall as its content, so the scene sits just above the headline instead of floating in a full-screen field */
+  .hero{min-height:0}
+  .hero-copy{grid-template-columns:minmax(0,1fr);gap:14px;margin-block-start:clamp(280px,40svh,440px)}
   .poster{object-position:50% 0}
   .hero-sub{margin-block-end:18px}
   .hint{font-size:13px}
@@ -265,6 +267,7 @@ h1{font-size:clamp(46px,5.7vw,108px);line-height:1.24}
   .svc-peek{display:none}
   .dlg-in{grid-template-columns:minmax(0,1fr)}.dlg-text{position:static}
 }
+@media (max-width:599px){.hero-copy{margin-block-start:clamp(190px,27svh,260px)}}
 @media (max-width:759px){
   .top{padding:12px var(--pad)}.logo{height:48px;padding:0 18px}.wm{height:16px}
   .top-cta{min-height:48px;padding:10px 16px;font-size:15px}.menu-btn{width:48px;height:48px}.menu-btn i{inset-inline:14px}.menu-btn i:first-child{top:19px}.menu-btn i:last-child{top:27px}.menu-btn[aria-expanded=true] i{top:23px!important}

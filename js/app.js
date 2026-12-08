@@ -63,6 +63,7 @@
   $$('[data-dialog]').forEach(function (b) {
     var dlg = d.getElementById(b.dataset.dialog); if (!dlg || !dlg.showModal) return;
     b.addEventListener('click', function () { dlg.showModal(); dlg.scrollTop = 0; });
+    dlg.addEventListener('close', function () { b.focus({ preventScroll: true }); });   /* focus goes back to the tile that opened it */
   });
   $$('dialog').forEach(function (dlg) {
     $$('[data-close]', dlg).forEach(function (x) { x.addEventListener('click', function () { dlg.close(); }); });

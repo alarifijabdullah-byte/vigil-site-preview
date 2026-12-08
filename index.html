@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>فيجل · نبتكر الحلول ونصنع الأثر الرقمي</title>
-<meta name="claude:search" content="Review preview of the redesigned Vigil studio website in Arabic: solid VIGIL letters on an orange field, selected work, six services, four process steps and a contact section.">
+<meta name="claude:search" content="Review preview of the redesigned Vigil studio website in Arabic: solid VIGIL letters on an orange field, two studio projects, six services, four process steps and a contact section.">
 <meta name="description" content="فيجل استوديو في الرياض للحلول الرقمية والتصميم والإنتاج الإبداعي: المواقع الإلكترونية، والقوائم الرقمية، والمساعد الذكي عبر واتساب، والمحتوى المرئي، والهوية البصرية، والدعم الفني.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_SA">
@@ -19,8 +19,9 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/alexandria-arabic-100-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/poster/hero.webp" media="(min-width:900px)">
-<link rel="preload" as="image" href="assets/poster/hero-p.webp" media="(max-width:899px)">
-<link rel="stylesheet" href="css/site.css?v=0c489258">
+<link rel="preload" as="image" href="assets/poster/hero-t.webp" media="(min-width:600px) and (max-width:899px)">
+<link rel="preload" as="image" href="assets/poster/hero-p.webp" media="(max-width:599px)">
+<link rel="stylesheet" href="css/site.css?v=e8b5f1b7">
 <script src="js/boot.js?v=c439c933"></script>
 </head>
 <body class="home">
@@ -41,11 +42,11 @@
 <main id="main">
 <section class="hero t-sig" id="top">
   <div class="hero-stage">
-    <picture><source media="(max-width:899px)" srcset="assets/poster/hero-p.webp"><img class="poster" src="assets/poster/hero.webp" alt="" width="1600" height="900" fetchpriority="high"></picture>
-    <canvas id="hero-canvas" role="img" aria-label="حروف اسم VIGIL مجسّمة بألوان الهوية، تتحرّك عند الاقتراب منها"></canvas>
+    <picture><source media="(max-width:599px)" srcset="assets/poster/hero-p.webp"><source media="(max-width:899px)" srcset="assets/poster/hero-t.webp"><img class="poster" src="assets/poster/hero.webp" alt="" width="1600" height="900" fetchpriority="high"></picture>
+    <canvas id="hero-canvas" role="img" aria-label="حروف اسم VIGIL مجسّمة بالحبري والعاجي على خلفية برتقالية، تتحرّك عند الاقتراب منها"></canvas>
+    <p class="hint" id="hint" aria-hidden="true"><span class="hint-ptr">حرّك الحروف بالمؤشر</span><span class="hint-tch">المس الحروف</span></p>
   </div>
   <div class="hero-copy">
-    <p class="hint" aria-hidden="true"><span class="hint-ptr">ادفع الحروف بالمؤشر</span><span class="hint-tch">المس الحروف</span></p>
     <h1><span class="sr">فيجل: </span><span class="ln"><span>نبتكر الحلول</span></span><span class="ln"><span>ونصنع الأثر الرقمي</span></span></h1>
     <div class="hero-side">
       <p class="hero-sub">استوديو للحلول الرقمية والتصميم والإنتاج الإبداعي في الرياض.</p>
@@ -67,17 +68,18 @@
   <div class="sec-head">
     <p class="label">الأعمال</p>
     <h2 id="work-h"><span class="ln"><span>أعمال مختارة</span></span></h2>
-    <p class="sec-sub">مشاريع من داخل الاستوديو.</p>
+    <p class="sec-sub">مشروعان صمّمهما ونفّذهما الاستوديو لنفسه.</p>
   </div>
   <div class="tiles">
     <article class="tile tile-1">
-      <button class="tile-btn" type="button" data-dialog="w-identity" aria-label="عرض التفاصيل: هوية فيجل الجديدة">
-        <span class="tile-img"><img src="assets/work/identity-cover.webp" alt="بطاقات وظرف بهوية فيجل الجديدة بالحبري والبرتقالي والعاجي" width="1600" height="1000" loading="lazy" decoding="async"></span>
+      <button class="tile-btn" type="button" data-dialog="w-identity" aria-label="عرض التفاصيل: هوية فيجل">
+        <span class="tile-img"><img src="assets/work/identity-cover.webp" alt="بطاقات وورق مراسلات وظرف بهوية فيجل بالحبري والعاجي على خلفية برتقالية" width="1600" height="1000" loading="lazy" decoding="async"></span>
         <span class="tile-open">عرض التفاصيل<svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
       </button>
       <div class="tile-cap">
-        <h3>هوية فيجل الجديدة</h3>
+        <h3>هوية فيجل</h3>
         <p class="tile-meta"><span class="chip">مشروع الاستوديو</span><span>هوية بصرية</span><span>٢٠٢٦</span></p>
+        <p class="tile-desc">تصميم هوية فيجل وتطبيقها على المطبوعات والوسائط الرقمية.</p>
       </div>
     </article>
     <article class="tile tile-2">
@@ -88,6 +90,7 @@
       <div class="tile-cap">
         <h3>موقع فيجل</h3>
         <p class="tile-meta"><span class="chip">مشروع الاستوديو</span><span>موقع إلكتروني</span><span>٢٠٢٦</span></p>
+        <p class="tile-desc">تصميم موقع فيجل وتطويره بالعربية والإنجليزية، للجوال والكمبيوتر.</p>
       </div>
     </article>
   </div>
@@ -124,7 +127,7 @@
             <p>تصميم قوائم رقمية للمطاعم والمقاهي تعزز تجربة العملاء وتسهّل عرض المنتجات والأسعار وتحديثها.</p>
             <a class="btn btn-main" href="https://wa.me/966501444443?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%A6%D9%85%20%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B9%D9%84%D9%8A%D8%A9." target="_blank" rel="noopener">اطلب عرض سعر<svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="sr"> (يفتح واتساب)</span></a>
           </div>
-          <figure class="svc-media"><picture><source media="(max-width:899px)" srcset="assets/gen/digital-menu-mobile.webp"><img src="assets/gen/digital-menu.webp" alt="شاشة قائمة عمودية على حامل، فيها مربعات برتقالية وبنفسجية وأطباق مجرّدة، وبجانبها فنجان عاجي" width="1536" height="1024" loading="lazy" decoding="async"></picture></figure>
+          <figure class="svc-media"><picture><source media="(max-width:899px)" srcset="assets/gen/digital-menu-mobile.webp"><img src="assets/gen/digital-menu.webp" alt="شاشة قائمة عمودية على حامل، فيها مربعات برتقالية وحبرية وأطباق مجرّدة، وبجانبها فنجان عاجي" width="1536" height="1024" loading="lazy" decoding="async"></picture></figure>
         </div>
       </div>
     </li>
@@ -138,7 +141,7 @@
             <p>حلول ذكية لخدمة العملاء والرد على الاستفسارات وإدارة الطلبات والحجوزات على مدار الساعة.</p>
             <a class="btn btn-main" href="https://wa.me/966501444443?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%20%D8%B9%D8%A8%D8%B1%20%D9%88%D8%A7%D8%AA%D8%B3%D8%A7%D8%A8." target="_blank" rel="noopener">اطلب عرض سعر<svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="sr"> (يفتح واتساب)</span></a>
           </div>
-          <figure class="svc-media"><picture><source media="(max-width:899px)" srcset="assets/gen/whatsapp-mobile.webp"><img src="assets/gen/whatsapp.webp" alt="فقاعتا محادثة، عاجية وزجاجية بنفسجية فيها ثلاث نقاط، وتحتهما تقويم حبري عليه علامة تأكيد برتقالية" width="1536" height="1024" loading="lazy" decoding="async"></picture></figure>
+          <figure class="svc-media"><picture><source media="(max-width:899px)" srcset="assets/gen/whatsapp-mobile.webp"><img src="assets/gen/whatsapp.webp" alt="فقاعتا محادثة، عاجية وبرتقالية فيها ثلاث نقاط، وتحتهما تقويم حبري عليه علامة تأكيد برتقالية" width="1536" height="1024" loading="lazy" decoding="async"></picture></figure>
         </div>
       </div>
     </li>
@@ -185,11 +188,11 @@
       </div>
     </li>
   </ol>
-  <p class="svc-note">المشاهد المرافقة للخدمات تصوّرية، من تصميم فيجل وإخراجه.</p>
+  <p class="svc-note">الصور المرافقة للخدمات تصوّرية.</p>
   <div class="svc-peek" id="svc-peek" aria-hidden="true"><img data-src="assets/gen/websites-mobile.webp" alt="" width="900" height="600"><img data-src="assets/gen/digital-menu-mobile.webp" alt="" width="900" height="600"><img data-src="assets/gen/whatsapp-mobile.webp" alt="" width="900" height="600"><img data-src="assets/gen/production-mobile.webp" alt="" width="900" height="600"><img data-src="assets/gen/identity-mobile.webp" alt="" width="900" height="600"><img data-src="assets/gen/support-mobile.webp" alt="" width="900" height="600"></div>
 </section>
 
-<section class="process t-uv" id="process" aria-labelledby="pro-h">
+<section class="process t-ink" id="process" aria-labelledby="pro-h">
   <div class="sec-head">
     <p class="label">المنهجية</p>
     <h2 id="pro-h"><span class="ln"><span>من الفكرة إلى التسليم</span></span></h2>
@@ -226,12 +229,13 @@
     <button class="dlg-x" type="button" data-close aria-label="إغلاق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     <div class="dlg-text">
       <p class="tile-meta"><span class="chip">مشروع الاستوديو</span><span>هوية بصرية</span><span>٢٠٢٦</span></p>
-      <h2 id="w-identity-h">هوية فيجل الجديدة</h2>
-      <p>نظام بصري جديد لفيجل: كتابة هندسية لاسم VIGIL تسكن نقطتها داخل حرف V، وأربعة ألوان صريحة تُستخدم مساحاتٍ كاملة، وخطّان للعناوين والنصوص، وقواعد للحركة، مع تطبيقه على البطاقات والمطبوعات.</p>
+      <h2 id="w-identity-h">هوية فيجل</h2>
+      <p>تصميم هوية فيجل وتطبيقها على المطبوعات والوسائط الرقمية.</p>
       <h3>نطاق العمل</h3>
-      <ul><li>الشعار والرمز</li><li>لوحة الألوان</li><li>الخطوط وسلّم الأحجام</li><li>تطبيقات المطبوعات</li><li>قواعد الحركة</li></ul>
+      <ul><li>الشعار</li><li>البطاقات والمطبوعات</li><li>الوسائط الرقمية</li></ul>
+      <p class="dlg-own">مشروع داخلي: فيجل هي صاحبة المشروع ومنفّذته.</p>
     </div>
-    <div class="dlg-shots"><figure><img src="assets/work/identity-1.webp" alt="تطبيق الهوية على البطاقات والمطبوعات" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>تطبيق الهوية على البطاقات والمطبوعات</figcaption></figure><figure><img src="assets/work/identity-2.webp" alt="الشعار والرمز" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>الشعار والرمز</figcaption></figure><figure><img src="assets/work/identity-3.webp" alt="لوحة الألوان الأربعة" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>لوحة الألوان الأربعة</figcaption></figure><figure><img src="assets/work/identity-4.webp" alt="الخطوط وسلّم الأحجام" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>الخطوط وسلّم الأحجام</figcaption></figure></div>
+    <div class="dlg-shots"><figure><img src="assets/work/identity-1.webp" alt="بطاقات العمل" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>بطاقات العمل</figcaption></figure><figure><img src="assets/work/identity-2.webp" alt="ورق المراسلات والملف والظرف" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>ورق المراسلات والملف والظرف</figcaption></figure><figure><img src="assets/work/identity-3.webp" alt="الهوية على الجوال وصورة المشاركة وأيقونة الموقع" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>الهوية على الجوال وصورة المشاركة وأيقونة الموقع</figcaption></figure></div>
   </div>
 </dialog>
 <dialog class="dlg t-ink" id="w-site" aria-labelledby="w-site-h">
@@ -240,16 +244,17 @@
     <div class="dlg-text">
       <p class="tile-meta"><span class="chip">مشروع الاستوديو</span><span>موقع إلكتروني</span><span>٢٠٢٦</span></p>
       <h2 id="w-site-h">موقع فيجل</h2>
-      <p>الموقع الذي تتصفّحه الآن، صُمّم وطُوّر كاملاً داخل الاستوديو: حروف VIGIL مجسّمة في المتصفح تتفاعل مع المؤشر واللمس، وست خدمات تفاعلية بمشاهد أُخرجت داخلياً، وحركة مرتبطة بالتمرير، بالعربية والإنجليزية.</p>
+      <p>تصميم موقع فيجل وتطويره بالعربية والإنجليزية، للجوال والكمبيوتر.</p>
       <h3>نطاق العمل</h3>
-      <ul><li>افتتاحية ثلاثية الأبعاد تفاعلية</li><li>ست خدمات تفاعلية بمشاهد أُخرجت داخل الاستوديو</li><li>حركة مرتبطة بالتمرير، وبديل ثابت عند تقليل الحركة</li><li>نسختان عربية وإنجليزية</li><li>تجربة مهيّأة للجوال والكمبيوتر</li></ul>
+      <ul><li>تصميم الواجهة</li><li>التطوير</li><li>نسختان عربية وإنجليزية</li><li>الجوال والكمبيوتر</li></ul>
+      <p class="dlg-own">مشروع داخلي: فيجل هي صاحبة المشروع ومنفّذته.</p>
     </div>
-    <div class="dlg-shots"><figure><img src="assets/work/site-1.webp" alt="قسم الخدمات على الكمبيوتر" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>قسم الخدمات على الكمبيوتر</figcaption></figure><figure><img src="assets/work/site-2.webp" alt="الموقع على الجوال: الافتتاحية والخدمات والتواصل" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>الموقع على الجوال: الافتتاحية والخدمات والتواصل</figcaption></figure><figure><img src="assets/work/site-3.webp" alt="قسم المنهجية" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>قسم المنهجية</figcaption></figure><figure><img src="assets/work/site-4.webp" alt="خاتمة التواصل" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>خاتمة التواصل</figcaption></figure></div>
+    <div class="dlg-shots"><figure><img src="assets/work/site-1.webp" alt="الموقع على الجوال: الافتتاحية والخدمات والتواصل" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>الموقع على الجوال: الافتتاحية والخدمات والتواصل</figcaption></figure><figure><img src="assets/work/site-2.webp" alt="قسم الخدمات على الكمبيوتر" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>قسم الخدمات على الكمبيوتر</figcaption></figure><figure><img src="assets/work/site-3.webp" alt="خاتمة التواصل على الكمبيوتر" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>خاتمة التواصل على الكمبيوتر</figcaption></figure></div>
   </div>
 </dialog>
 <script src="vendor/gsap.min.js" defer></script>
 <script src="vendor/ScrollTrigger.min.js" defer></script>
-<script src="js/app.js?v=3928807d" defer></script>
-<script type="module" src="js/scene.bundle.js?v=3bd356f6"></script>
+<script src="js/app.js?v=2eff3399" defer></script>
+<script type="module" src="js/scene.bundle.js?v=60bc6559"></script>
 </body>
 </html>

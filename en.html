@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vigil · Fresh solutions, real digital impact</title>
-<meta name="claude:search" content="Review preview of the redesigned Vigil studio website in English: solid VIGIL letters on an orange field, selected work, six services, four process steps and a contact section.">
+<meta name="claude:search" content="Review preview of the redesigned Vigil studio website in English: solid VIGIL letters on an orange field, two studio projects, six services, four process steps and a contact section.">
 <meta name="description" content="Vigil is a Riyadh studio for digital solutions, design and creative production: websites, digital menus, a WhatsApp assistant, video content, brand identity and ongoing support.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
@@ -19,8 +19,9 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/alexandria-latin-100-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/poster/hero.webp" media="(min-width:900px)">
-<link rel="preload" as="image" href="assets/poster/hero-p.webp" media="(max-width:899px)">
-<link rel="stylesheet" href="css/site.css?v=0c489258">
+<link rel="preload" as="image" href="assets/poster/hero-t.webp" media="(min-width:600px) and (max-width:899px)">
+<link rel="preload" as="image" href="assets/poster/hero-p.webp" media="(max-width:599px)">
+<link rel="stylesheet" href="css/site.css?v=e8b5f1b7">
 <script src="js/boot.js?v=c439c933"></script>
 </head>
 <body class="home">
@@ -41,11 +42,11 @@
 <main id="main">
 <section class="hero t-sig" id="top">
   <div class="hero-stage">
-    <picture><source media="(max-width:899px)" srcset="assets/poster/hero-p.webp"><img class="poster" src="assets/poster/hero.webp" alt="" width="1600" height="900" fetchpriority="high"></picture>
-    <canvas id="hero-canvas" role="img" aria-label="The letters of the VIGIL name as solid objects in the brand colours; they move when you get close"></canvas>
+    <picture><source media="(max-width:599px)" srcset="assets/poster/hero-p.webp"><source media="(max-width:899px)" srcset="assets/poster/hero-t.webp"><img class="poster" src="assets/poster/hero.webp" alt="" width="1600" height="900" fetchpriority="high"></picture>
+    <canvas id="hero-canvas" role="img" aria-label="The letters of the VIGIL name as solid ink and ivory objects on an orange field; they move when you get close"></canvas>
+    <p class="hint" id="hint" aria-hidden="true"><span class="hint-ptr">Move the letters with your cursor</span><span class="hint-tch">Tap the letters</span></p>
   </div>
   <div class="hero-copy">
-    <p class="hint" aria-hidden="true"><span class="hint-ptr">Push the letters around</span><span class="hint-tch">Tap the letters</span></p>
     <h1><span class="sr">Vigil: </span><span class="ln"><span>Fresh solutions.</span></span><span class="ln"><span>Real digital impact.</span></span></h1>
     <div class="hero-side">
       <p class="hero-sub">A Riyadh studio for digital solutions, design and creative production.</p>
@@ -67,17 +68,18 @@
   <div class="sec-head">
     <p class="label">Work</p>
     <h2 id="work-h"><span class="ln"><span>Selected work</span></span></h2>
-    <p class="sec-sub">Projects from inside the studio.</p>
+    <p class="sec-sub">Two projects the studio designed and built for itself.</p>
   </div>
   <div class="tiles">
     <article class="tile tile-1">
-      <button class="tile-btn" type="button" data-dialog="w-identity" aria-label="View details: The new Vigil identity">
-        <span class="tile-img"><img src="assets/work/identity-cover.webp" alt="Cards and an envelope in the new Vigil identity, in ink, orange and ivory" width="1600" height="1000" loading="lazy" decoding="async"></span>
+      <button class="tile-btn" type="button" data-dialog="w-identity" aria-label="View details: The Vigil identity">
+        <span class="tile-img"><img src="assets/work/identity-cover.webp" alt="Cards, a letterhead and an envelope in the Vigil identity, in ink and ivory on an orange field" width="1600" height="1000" loading="lazy" decoding="async"></span>
         <span class="tile-open">View details<svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
       </button>
       <div class="tile-cap">
-        <h3>The new Vigil identity</h3>
+        <h3>The Vigil identity</h3>
         <p class="tile-meta"><span class="chip">Studio project</span><span>Brand identity</span><span>2026</span></p>
+        <p class="tile-desc">The Vigil identity, designed and applied across print and digital media.</p>
       </div>
     </article>
     <article class="tile tile-2">
@@ -88,6 +90,7 @@
       <div class="tile-cap">
         <h3>The Vigil website</h3>
         <p class="tile-meta"><span class="chip">Studio project</span><span>Website</span><span>2026</span></p>
+        <p class="tile-desc">The Vigil website, designed and built in Arabic and English for phone and desktop.</p>
       </div>
     </article>
   </div>
@@ -124,7 +127,7 @@
             <p>Digital menus for restaurants and cafés. Easy for guests to browse, easy for you to update items and prices.</p>
             <a class="btn btn-main" href="https://wa.me/966501444443?text=Hello%2C%20I%27d%20like%20a%20quote%20for%3A%20Interactive%20digital%20menus." target="_blank" rel="noopener">Get a quote<svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="sr"> (opens WhatsApp)</span></a>
           </div>
-          <figure class="svc-media"><picture><source media="(max-width:899px)" srcset="assets/gen/digital-menu-mobile.webp"><img src="assets/gen/digital-menu.webp" alt="An upright menu screen on a stand with orange and violet tiles and abstract plates, an ivory cup beside it" width="1536" height="1024" loading="lazy" decoding="async"></picture></figure>
+          <figure class="svc-media"><picture><source media="(max-width:899px)" srcset="assets/gen/digital-menu-mobile.webp"><img src="assets/gen/digital-menu.webp" alt="An upright menu screen on a stand with orange and ink tiles and abstract plates, an ivory cup beside it" width="1536" height="1024" loading="lazy" decoding="async"></picture></figure>
         </div>
       </div>
     </li>
@@ -138,7 +141,7 @@
             <p>A smart assistant that answers questions and handles orders and bookings on WhatsApp, around the clock.</p>
             <a class="btn btn-main" href="https://wa.me/966501444443?text=Hello%2C%20I%27d%20like%20a%20quote%20for%3A%20WhatsApp%20intelligent%20assistant." target="_blank" rel="noopener">Get a quote<svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="sr"> (opens WhatsApp)</span></a>
           </div>
-          <figure class="svc-media"><picture><source media="(max-width:899px)" srcset="assets/gen/whatsapp-mobile.webp"><img src="assets/gen/whatsapp.webp" alt="Two chat bubbles, one ivory and one violet glass with three dots, above an ink calendar with an orange tick" width="1536" height="1024" loading="lazy" decoding="async"></picture></figure>
+          <figure class="svc-media"><picture><source media="(max-width:899px)" srcset="assets/gen/whatsapp-mobile.webp"><img src="assets/gen/whatsapp.webp" alt="Two chat bubbles, one ivory and one orange with three dots, above an ink calendar with an orange tick" width="1536" height="1024" loading="lazy" decoding="async"></picture></figure>
         </div>
       </div>
     </li>
@@ -185,11 +188,11 @@
       </div>
     </li>
   </ol>
-  <p class="svc-note">The visuals next to each service are concept scenes, designed and rendered by Vigil.</p>
+  <p class="svc-note">The service visuals are concept images.</p>
   <div class="svc-peek" id="svc-peek" aria-hidden="true"><img data-src="assets/gen/websites-mobile.webp" alt="" width="900" height="600"><img data-src="assets/gen/digital-menu-mobile.webp" alt="" width="900" height="600"><img data-src="assets/gen/whatsapp-mobile.webp" alt="" width="900" height="600"><img data-src="assets/gen/production-mobile.webp" alt="" width="900" height="600"><img data-src="assets/gen/identity-mobile.webp" alt="" width="900" height="600"><img data-src="assets/gen/support-mobile.webp" alt="" width="900" height="600"></div>
 </section>
 
-<section class="process t-uv" id="process" aria-labelledby="pro-h">
+<section class="process t-ink" id="process" aria-labelledby="pro-h">
   <div class="sec-head">
     <p class="label">Process</p>
     <h2 id="pro-h"><span class="ln"><span>From idea to handover</span></span></h2>
@@ -226,12 +229,13 @@
     <button class="dlg-x" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     <div class="dlg-text">
       <p class="tile-meta"><span class="chip">Studio project</span><span>Brand identity</span><span>2026</span></p>
-      <h2 id="w-identity-h">The new Vigil identity</h2>
-      <p>A new visual system for Vigil: a geometric VIGIL wordmark with its dot sitting inside the V, four blunt colours used as whole fields, two typefaces and a set of motion rules, carried onto cards and print.</p>
+      <h2 id="w-identity-h">The Vigil identity</h2>
+      <p>The Vigil identity, designed and applied across print and digital media.</p>
       <h3>Scope</h3>
-      <ul><li>Logo and symbol</li><li>Colour palette</li><li>Type and size scale</li><li>Print applications</li><li>Motion rules</li></ul>
+      <ul><li>Logo</li><li>Cards and print</li><li>Digital media</li></ul>
+      <p class="dlg-own">An in-house project: Vigil is both the owner and the maker.</p>
     </div>
-    <div class="dlg-shots"><figure><img src="assets/work/identity-1.webp" alt="The identity on cards and print" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>The identity on cards and print</figcaption></figure><figure><img src="assets/work/identity-2.webp" alt="Logo and symbol" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>Logo and symbol</figcaption></figure><figure><img src="assets/work/identity-3.webp" alt="The four-colour palette" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>The four-colour palette</figcaption></figure><figure><img src="assets/work/identity-4.webp" alt="Type and size scale" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>Type and size scale</figcaption></figure></div>
+    <div class="dlg-shots"><figure><img src="assets/work/identity-1.webp" alt="Business cards" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>Business cards</figcaption></figure><figure><img src="assets/work/identity-2.webp" alt="Letterhead, folder and envelope" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>Letterhead, folder and envelope</figcaption></figure><figure><img src="assets/work/identity-3.webp" alt="The identity on a phone, a share image and the site icon" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>The identity on a phone, a share image and the site icon</figcaption></figure></div>
   </div>
 </dialog>
 <dialog class="dlg t-ink" id="w-site" aria-labelledby="w-site-h">
@@ -240,16 +244,17 @@
     <div class="dlg-text">
       <p class="tile-meta"><span class="chip">Studio project</span><span>Website</span><span>2026</span></p>
       <h2 id="w-site-h">The Vigil website</h2>
-      <p>The site you&#x27;re on right now, designed and built end to end in the studio: the VIGIL letters as solid objects in the browser that react to your cursor or finger, six interactive services with scenes rendered in-house, and scroll-driven motion, in Arabic and English.</p>
+      <p>The Vigil website, designed and built in Arabic and English for phone and desktop.</p>
       <h3>Scope</h3>
-      <ul><li>Interactive 3D opening</li><li>Six interactive services with in-house rendered scenes</li><li>Scroll-driven motion, with a still version for reduced motion</li><li>Arabic and English versions</li><li>Tuned for phone and desktop</li></ul>
+      <ul><li>Interface design</li><li>Development</li><li>Arabic and English versions</li><li>Phone and desktop</li></ul>
+      <p class="dlg-own">An in-house project: Vigil is both the owner and the maker.</p>
     </div>
-    <div class="dlg-shots"><figure><img src="assets/work/site-1.webp" alt="The services section on desktop" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>The services section on desktop</figcaption></figure><figure><img src="assets/work/site-2.webp" alt="The site on a phone: opening, services and contact" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>The site on a phone: opening, services and contact</figcaption></figure><figure><img src="assets/work/site-3.webp" alt="The process section" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>The process section</figcaption></figure><figure><img src="assets/work/site-4.webp" alt="The contact ending" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>The contact ending</figcaption></figure></div>
+    <div class="dlg-shots"><figure><img src="assets/work/site-1.webp" alt="The site on a phone: opening, services and contact" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>The site on a phone: opening, services and contact</figcaption></figure><figure><img src="assets/work/site-2.webp" alt="The services section on desktop" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>The services section on desktop</figcaption></figure><figure><img src="assets/work/site-3.webp" alt="The contact ending on desktop" width="1600" height="1000" loading="lazy" decoding="async"><figcaption>The contact ending on desktop</figcaption></figure></div>
   </div>
 </dialog>
 <script src="vendor/gsap.min.js" defer></script>
 <script src="vendor/ScrollTrigger.min.js" defer></script>
-<script src="js/app.js?v=3928807d" defer></script>
-<script type="module" src="js/scene.bundle.js?v=3bd356f6"></script>
+<script src="js/app.js?v=2eff3399" defer></script>
+<script type="module" src="js/scene.bundle.js?v=60bc6559"></script>
 </body>
 </html>

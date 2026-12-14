@@ -308,15 +308,11 @@ html[lang=en] .pc h3{line-height:1.1}
 .mq{color:var(--ink);text-shadow:none}
 
 .mqwrap{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);inset:auto auto 0 0}
-.pic{container-type:size}
 .pic .cut{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
-.orbit{--r:min(41cqw,50vw);position:absolute;left:50%;top:78%;width:0;height:0;perspective:calc(var(--r)*5);pointer-events:none}
-.orbit .spin{position:absolute;inset:0;transform-style:preserve-3d;animation:orb 26s linear infinite}
-.orbit span{position:absolute;left:calc(var(--r)*-.42);top:calc(var(--r)*-.2);width:calc(var(--r)*.84);height:calc(var(--r)*.4);display:grid;place-items:center;font-weight:600;font-size:calc(var(--r)*.25);line-height:1;white-space:nowrap;color:var(--blue);backface-visibility:hidden;-webkit-backface-visibility:hidden;text-shadow:0 1px 0 rgba(255,255,255,.55),0 10px 26px rgba(16,18,22,.28)}
+.orbit{position:absolute;left:50%;top:78%;width:0;height:0;perspective:calc(var(--r,200px)*5);-webkit-perspective:calc(var(--r,200px)*5);pointer-events:none}
+.orbit span{position:absolute;left:calc(var(--r)*-.42);top:calc(var(--r)*-.2);width:calc(var(--r)*.84);height:calc(var(--r)*.4);display:grid;place-items:center;font-weight:600;font-size:calc(var(--r)*.25);line-height:1;white-space:nowrap;color:var(--blue);will-change:transform;text-shadow:0 1px 0 rgba(255,255,255,.55),0 10px 26px rgba(16,18,22,.28)}
 html[lang=en] .orbit span{font-size:calc(var(--r)*.155);letter-spacing:.04em}
 .orbit.back span{color:var(--ink);opacity:.42;text-shadow:none}
-@keyframes orb{from{transform:rotateX(-11deg) rotateY(0)}to{transform:rotateX(-11deg) rotateY(360deg)}}
-@media (prefers-reduced-motion:reduce){.orbit .spin{animation:none;transform:rotateX(-9deg) rotateY(-22deg)}}
 
 .dmore{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin-top:clamp(28px,4vw,60px)}
 .dmore section{border:1px solid var(--line,rgba(127,127,127,.28));border-radius:14px;padding:clamp(16px,2vw,26px);min-width:0}
@@ -338,7 +334,7 @@ html[lang=en] .orbit span{font-size:calc(var(--r)*.155);letter-spacing:.04em}
 
 <main id="top">
   <section class="hero">
-    <div class="pic"><picture><source srcset="media/portrait.webp" type="image/webp"><img src="media/portrait.jpg" width="1100" height="1100" alt="" id="pic"></picture><div class="orbit back" aria-hidden="true"><div class="spin" id="ob"></div></div><img class="cut" src="media/portrait-cut.webp" width="1100" height="1100" alt=""><div class="orbit front" aria-hidden="true"><div class="spin" id="of"></div></div></div>
+    <div class="pic"><picture><source srcset="media/portrait.webp" type="image/webp"><img src="media/portrait.jpg" width="1100" height="1100" alt="" id="pic"></picture><div class="orbit back" aria-hidden="true" id="ob"></div><img class="cut" src="media/portrait-cut.webp" width="1100" height="1100" alt=""><div class="orbit front" aria-hidden="true" id="of"></div></div>
     <div class="loc"><span data-t="where"></span><i aria-hidden="true">◍</i></div>
     <div class="role"><p data-t="role"></p><div class="hl"><a href="#work" data-t="hlw"></a><a href="#cv" data-t="hlc"></a></div></div>
     <h1 class="mqwrap" id="h1"><span class="mq" id="mq"></span></h1>
@@ -510,13 +506,18 @@ const KEEP={'cv-screening':{cls:'a',cover:'cv-0',demo:'media/cv-demo.html',shots
    mini:[{ar:'تقارير المواقع بصيغ مختلفة',en:'Site reports in different formats'},{ar:'توحيد وتجميع حسب المشروع',en:'Unified and rolled up by project'},{ar:'صفحة واحدة للإدارة',en:'One page for management'}]}};
 const W=Object.keys(KEEP).map(id=>Object.assign(byId[id],KEEP[id]));
 
+let orbDir=1,orbA=-22,orbR=200;
+function orbSize(){const p=document.querySelector('.pic');orbR=Math.min(p.clientWidth*.41,innerWidth*.5);p.style.setProperty('--r',orbR+'px')}
+function orbDraw(){[['of',0],['ob',1]].forEach(([id,back])=>{const k=$(id).children;for(let i=0;i<k.length;i++){const a=orbDir*i*45+orbA,c=Math.cos(a*Math.PI/180),show=back?c<-.04:c>.04;k[i].style.visibility=show?'visible':'hidden';if(show)k[i].style.transform=`rotateX(-11deg) rotateY(${a}deg) translateZ(${orbR}px)${back?' rotateY(180deg)':''}`}})}
+addEventListener('resize',()=>{orbSize();orbDraw()});
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){let t0=0;const step=t=>{if(t0&&!document.hidden)orbA=(orbA+(t-t0)*.014)%360;t0=t;orbDraw();requestAnimationFrame(step)};requestAnimationFrame(step)}
 function render(){
   H.lang=lang;H.dir=lang==='ar'?'rtl':'ltr';document.title=lang==='ar'?'عبدالله العريفي · Abdullah Alarifi':'Abdullah Alarifi · عبدالله العريفي';
   qa('[data-t]').forEach(e=>e.innerHTML=L(T[e.dataset.t]));
   $('lang').textContent=U().lang;$('lang').setAttribute('aria-label',U().langLabel);$('dCopy').textContent=U().copy;$('dX').textContent=U().close;
   $('pic').alt=L(T.name);$('h1').setAttribute('aria-label',L(T.name));
   const w=`<span aria-hidden="true">${L(T.name)} —</span>`;$('mq').innerHTML=w+w+w+w;
-  {const ws=(lang==='ar'?['عبدالله','العريفي']:['ABDULLAH','ALARIFI']),N=8,dir=lang==='ar'?1:-1;const mk=back=>Array.from({length:N},(_,i)=>`<span style="transform:rotateY(${dir*i*360/N}deg) translateZ(var(--r))${back?' rotateY(180deg)':''}">${ws[i%2]}</span>`).join('');$('ob').innerHTML=mk(1);$('of').innerHTML=mk(0)}
+  {const ws=(lang==='ar'?['عبدالله','العريفي']:['ABDULLAH','ALARIFI']);orbDir=lang==='ar'?1:-1;const mk=()=>Array.from({length:8},(_,i)=>`<span>${ws[i%2]}</span>`).join('');$('ob').innerHTML=mk();$('of').innerHTML=mk();orbSize();orbDraw()}
   $('wgrid').innerHTML=W.map(p=>{const x=L(p);
     const vis=p.cover?`<button type="button" class="vis" data-open="${p.id}" data-cursor="view" aria-label="${esc(x.t)}"><img class="cv" src="media/${p.cover}.webp" alt="${esc(L(p.shots[0]))}" loading="lazy" width="1440" height="900"></button>`:`<ol class="mini vis" aria-label="${esc(x.t)}">${p.mini.map(m=>`<li>${esc(L(m))}</li>`).join('')}</ol>`;
     return `<article class="pc ${p.cls}">${vis}<div class="txt"><div class="top"><span class="catl">${L(p.cat)}</span><span class="tag">${L(ST[p.st])}</span></div><h3>${esc(x.t)}</h3><p class="ben">${esc(L(p.ben))}</p><button type="button" class="go" data-open="${p.id}">${U().viewp}</button></div></article>`}).join('');

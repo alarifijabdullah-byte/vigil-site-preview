@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>عبدالله العريفي · Abdullah Alarifi</title>
-<meta name="claude:search" content="Personal portfolio of Abdullah Alarifi in Arabic and English. A portrait hero with a large moving name, then automation and AI projects told as problem and solution stories with large screens and flow diagrams, a list of websites with moving previews, a strip of social posts, and a wall of 3D films with a play button and sound control. Ink and ivory design with one blue accent.">
+<meta name="claude:search" content="Personal portfolio of Abdullah Alarifi in Arabic and English. A portrait hero with a large moving name, then automation and AI projects told as problem and solution stories with large screens and flow diagrams, a list of websites with moving previews, a strip of social posts, and a short section on creative and 3D skills. Ink and ivory design with one blue accent.">
 <meta name="description" content="عبدالله العريفي: خبرة إدارية وبناء حلول أتمتة وذكاء اصطناعي. قصص أتمتة، مواقع، وأفلام ثلاثية الأبعاد.">
 <meta property="og:title" content="عبدالله العريفي · Abdullah Alarifi">
 <meta property="og:description" content="Administrative experience, automation and AI solutions.">
@@ -246,12 +246,66 @@ html[lang=en] .dtitle{line-height:1}
 .veil{position:fixed;inset:0;z-index:55;background:var(--blue);pointer-events:none;transform:translateY(101%)}
 #toast{position:fixed;inset-block-end:20px;inset-inline:0;margin:auto;width:max-content;max-width:90%;background:var(--ivory);color:var(--ink);font-size:14px;font-weight:600;padding:10px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .25s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.3)}
 #toast.on{opacity:1}
+/* v4 */
+.sec{padding:clamp(48px,7vw,110px) var(--pad)}
+.head{margin-bottom:clamp(22px,3.4vw,52px)}
+.head h2{font-size:clamp(2.1rem,6vw,5.4rem)}
+.hl{display:flex;gap:18px;margin-top:1.1em;font-size:15.5px;font-weight:600}
+.hl a{text-underline-offset:5px}
+.wgrid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(12px,1.8vw,26px)}
+.pc{background:var(--ivory2);border-radius:clamp(12px,1.4vw,20px);padding:clamp(16px,2vw,28px);display:flex;flex-direction:column;gap:14px;min-width:0}
+.pc.a{grid-column:span 5}.pc.b{grid-column:span 7}.pc.c{grid-column:span 12;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:center;gap:clamp(16px,3vw,48px)}
+.pc .top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.pc .catl{font:500 12.5px var(--mono);color:var(--mut);display:flex;gap:8px;align-items:center}
+.pc .catl::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--blue)}
+.pc h3{font-size:clamp(1.45rem,2.6vw,2.4rem);line-height:1.3;font-weight:500}
+html[lang=en] .pc h3{line-height:1.1}
+.pc .ben{font-size:clamp(1rem,1.25vw,1.15rem);color:#33312d}
+.pc .vis{order:-1;border-radius:10px;overflow:hidden;display:block;width:100%}
+.pc.c .vis{order:0}
+.pc .vis img{width:100%;height:auto;border-radius:10px;box-shadow:0 20px 50px -24px rgba(16,18,22,.5),0 0 0 1px rgba(16,18,22,.08)}
+.pc .go{align-self:flex-start;margin-top:auto;padding:12px 20px;font-size:15.5px}
+.pc .txt{display:flex;flex-direction:column;gap:12px;min-width:0;flex:1}
+.mini{background:var(--ink);color:var(--ivory);border-radius:10px;padding:clamp(16px,2vw,26px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;position:relative;list-style:none;margin:0}
+.mini li{font-size:clamp(.92rem,1.1vw,1.05rem);font-weight:500;line-height:1.45;padding-top:26px;position:relative}
+.mini li::before{content:"";position:absolute;top:0;inset-inline-start:0;width:14px;height:14px;border-radius:50%;border:2px solid var(--ivory);background:var(--ink);z-index:1}
+.mini li:last-child::before{background:var(--blue-i);border-color:var(--blue-i)}
+.mini li::after{content:"";position:absolute;top:7px;inset-inline-start:14px;inset-inline-end:-10px;height:1px;background:rgba(242,238,229,.35)}
+.mini li:last-child::after{display:none}
+@media (max-width:900px){.pc.a,.pc.b,.pc.c{grid-column:1/-1}.pc.c{display:flex}.pc.c .vis{order:-1}}
+.skills{padding-block:clamp(30px,5vw,70px)}
+.sk{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,auto);gap:clamp(20px,5vw,80px);align-items:center}
+.sk h2{font-size:clamp(1.7rem,3.8vw,3.2rem);font-weight:500;line-height:1.25;margin-bottom:12px}
+.sk p{color:var(--mut);max-width:30em;font-size:clamp(1rem,1.3vw,1.2rem)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.chips span{border:1px solid var(--ln);border-radius:999px;padding:8px 16px;font-size:15px;font-weight:500}
+.sk figure{margin:0;width:min(100%,300px)}
+.sk .stage video{width:100%;height:auto;max-height:none}
+.sk figcaption{font-size:14px;color:var(--mut);margin-top:10px}
+@media (max-width:760px){.sk{grid-template-columns:minmax(0,1fr)}.sk figure{width:min(70vw,280px)}}
+.vg{font-size:16px!important;color:var(--mut)}
+.vg a{color:var(--fg);font-weight:600;text-underline-offset:4px}
+.two p{font-size:clamp(1.02rem,1.35vw,1.22rem)}
+.xp li{padding:20px 0}
+.dgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,48px) clamp(18px,4vw,70px);margin-top:clamp(24px,4vw,56px)}
+.dgrid h4{font:500 12.5px var(--mono);color:var(--mut);margin:0 0 8px;display:flex;gap:8px;align-items:center}
+.dgrid h4::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--blue-i)}
+.dgrid p{font-size:clamp(1rem,1.3vw,1.2rem)}
+.dgrid .w{grid-column:1/-1}
+.dnote{color:var(--mut);font-size:15px;margin-top:clamp(18px,3vw,36px);max-width:46em}
+@media (max-width:820px){.dgrid{grid-template-columns:minmax(0,1fr)}}
+.verr{color:var(--mut);font-size:14px;margin-top:8px}.verr a{color:var(--blue-i)}
+
+.pc .mini.vis{display:grid}
+.curve{height:clamp(28px,6vw,90px)}
+.head .go{justify-self:start;align-self:end}
+@media (max-width:520px){.pc .mini.vis{grid-template-columns:minmax(0,1fr);gap:12px}.mini li{padding-top:0;padding-inline-start:26px}.mini li::after{top:14px;bottom:-12px;inset-inline-start:6px;inset-inline-end:auto;width:1px;height:auto}.mini li::before{top:5px}.pc{padding:14px;gap:12px}.pc .go{padding:10px 18px}}
 </style>
 </head>
 <body>
 <header class="bar">
   <a class="logo" href="#top" data-t="name"></a>
-  <nav aria-label="Sections"><a href="#automation" data-t="n1"></a><a href="#web" data-t="n2"></a><a href="#films" class="opt" data-t="n3"></a><a href="#contact" data-t="n4"></a></nav>
+  <nav aria-label="Sections"><a href="#work" data-t="n1"></a><a href="#skills" class="opt" data-t="n2"></a><a href="#cv" data-t="n3"></a><a href="#contact" data-t="n4"></a></nav>
   <button class="lang" id="lang" type="button"></button>
 </header>
 
@@ -259,47 +313,38 @@ html[lang=en] .dtitle{line-height:1}
   <section class="hero">
     <div class="pic"><picture><source srcset="media/portrait.webp" type="image/webp"><img src="media/portrait.jpg" width="1100" height="1100" alt="" id="pic"></picture></div>
     <div class="loc"><span data-t="where"></span><i aria-hidden="true">◍</i></div>
-    <p class="role" data-t="role"></p>
+    <div class="role"><p data-t="role"></p><div class="hl"><a href="#work" data-t="hlw"></a><a href="#cv" data-t="hlc"></a></div></div>
     <h1 class="mqwrap" id="h1"><span class="mq" id="mq"></span></h1>
   </section>
 
-  <section class="sec intro" id="intro">
-    <h2 data-t="lead"></h2>
-    <div><p data-t="lead2"></p><a class="round mag" href="#automation" data-t="cta"></a></div>
-  </section>
-
-  <section class="sec" id="automation" style="padding-top:0">
-    <div class="head"><div><div class="kick" data-t="k3"></div><h2 class="rv" data-t="h3"></h2></div><p data-t="p3"></p></div>
-    <div id="cases"></div>
-  </section>
-
-  <section class="sec" id="web" style="padding-top:0">
-    <div class="head"><div><div class="kick" data-t="k2"></div><h2 class="rv" data-t="h2"></h2></div><p data-t="p2"></p></div>
-    <div class="rows" id="rows"></div>
-    <div class="subhead"><h3 data-t="h4"></h3><p data-t="p4"></p></div>
-    <button type="button" class="strip-btn" id="stripBtn" data-open="insta" data-cursor="view"><div class="strip"><div class="tr" id="strip"></div></div></button>
+  <section class="sec work" id="work">
+    <div class="head"><div><div class="kick" data-t="kw"></div><h2 class="rv" data-t="hw"></h2></div></div>
+    <div class="wgrid" id="wgrid"></div>
   </section>
 
   <div class="curve" aria-hidden="true"><i></i></div>
-  <section class="sec dark" id="films">
-    <div class="head"><div><div class="kick" data-t="k1"></div><h2 class="rv" data-t="h1"></h2></div><p data-t="p1"></p></div>
-    <div class="wall" id="wall"></div>
-    <div class="subhead"><h3 data-t="h1b"></h3><p data-t="sub3"></p></div>
-    <div class="duo" id="duo"></div>
+  <section class="sec dark skills" id="skills">
+    <div class="sk">
+      <div><div class="kick" data-t="ks"></div><h2 data-t="hs"></h2><p data-t="ps"></p><div class="chips"><span>Blender</span><span data-t="chip3d"></span></div></div>
+      <figure><div class="stage" data-player><video id="skv" controls playsinline preload="none" poster="media/riyadh-poster.webp" width="512" height="910"><source src="media/riyadh.mp4" type="video/mp4"></video></div><figcaption data-t="skcap"></figcaption></figure>
+    </div>
   </section>
   <div class="curve up" aria-hidden="true"><i></i></div>
 
-  <section class="sec" id="about">
+  <section class="sec" id="about" style="padding-bottom:0">
     <div class="head"><div><div class="kick" data-t="k5"></div><h2 class="rv" data-t="h5"></h2></div></div>
     <div class="two">
-      <div><p data-t="a1"></p><p data-t="a2"></p></div>
+      <div><p data-t="a1"></p><p data-t="a2"></p><p class="vg" data-t="vg"></p></div>
       <ul class="rules">
         <li><i>01</i><div><b data-t="r1"></b><span data-t="r1b"></span></div></li>
         <li><i>02</i><div><b data-t="r2"></b><span data-t="r2b"></span></div></li>
         <li><i>03</i><div><b data-t="r3"></b><span data-t="r3b"></span></div></li>
       </ul>
     </div>
-    <ol class="xp" id="experience">
+  </section>
+  <section class="sec" id="cv">
+    <div class="head"><div><div class="kick" data-t="k6"></div><h2 class="rv" data-t="h6"></h2></div><a class="go" href="#contact" data-t="cvcta"></a></div>
+    <ol class="xp" style="margin-top:0">
       <li><span class="yr" data-t="y1"></span><div><b data-t="x1"></b><em data-t="x1e"></em><span data-t="x1d"></span></div></li>
       <li><span class="yr">2025 — 2026</span><div><b data-t="x2"></b><em data-t="x2e"></em><span data-t="x2d"></span></div></li>
       <li><span class="yr">2023 — 2025</span><div><b data-t="x3"></b><em data-t="x3e"></em><span data-t="x3d"></span></div></li>
@@ -377,37 +422,12 @@ const ST={live:{ar:'موقع منشور',en:'Live site'},complete:{ar:'تصمي�
 const S=(n,a,e)=>({src:`media/${n}.webp`,ar:a,en:e});
 
 const P=[
- {id:'vigil-film',cat:'three',type:'film',cls:'f1',v:'film3d',dur:'0:11',ratio:'4:3',st:'final',
-  ar:{t:'فيلم شعار VIGIL',l:'ممر مضيء ينتهي بحروف VIGIL مجسّمة.',d:'فيلم قصير يقود الكاميرا عبر ممر من الخطوط المضيئة والانعكاسات حتى تظهر الحروف.'},
-  en:{t:'VIGIL: the logo film',l:'A lit corridor that ends in solid VIGIL lettering.',d:'A short film that takes the camera down a corridor of light lines and reflections until the letters appear.'}},
- {id:'riyadh-unfolded',cat:'three',type:'film',cls:'f2',v:'riyadh',dur:'0:20',ratio:'9:16',st:'final',
-  ar:{t:'الرياض تتكشّف',l:'مجسّم للرياض ومعالمها في ريل عمودي.',d:'المدينة تنبني طبقة بعد طبقة، من الأحياء إلى الأبراج، وتنتهي بعلامة الاستوديو.'},
-  en:{t:'Riyadh Unfolded',l:'A model of Riyadh and its landmarks in a vertical reel.',d:'The city builds layer by layer, from districts to towers, and closes on the studio mark.'}},
- {id:'four-worlds',cat:'three',type:'film',cls:'f3',v:'four',dur:'0:30',ratio:'4:3',st:'final',
-  ar:{t:'أربعة عوالم',l:'الشعار يعبر أربعة عوالم بصرية.',d:'علامة واحدة تمر بأربعة أساليب: ورق هندسي، وتروس معدنية، ولوحة زيتية، وواجهة برمجة.'},
-  en:{t:'Four Worlds',l:'The logo crossing four visual worlds.',d:'One mark passing through four styles: technical paper, metal gears, an oil painting and a code interface.'}},
- {id:'sixteen-worlds',cat:'three',type:'film',cls:'f4',v:'sixteen',dur:'0:30',ratio:'4:3',st:'final',
-  ar:{t:'ستة عشر عالمًا',l:'علامة V بست عشرة خامة.',d:'العلامة نفسها تتبدل خامتها في كل لقطة: كروم سائل، ورمل، وخشب، وتروس، وضوء.'},
-  en:{t:'Sixteen Worlds',l:'The V mark in sixteen materials.',d:'The same mark changes material in every shot: liquid chrome, sand, wood, gears, light.'}},
- {id:'studio-scene',cat:'three',type:'scene',v:'pixel',poster:'pixel-poster',st:'complete',tools:'Three.js · WebGL',
-  shots:[S('pixel-0','نسخة الغروب','Sunset version'),S('pixel-1','النسخة الليلية','Night version')],extra:'night',
-  ar:{t:'استوديو فيجل: مشهد حي',l:'مشهد استوديو يعمل خلفيةً متحركة للحاسوب، بنسختين.',d:'غرفة استوديو مبنية بالكود: كاميرا تتحرك ببطء، وشاشات مونتاج، وساعة وتاريخ حيّان. تعمل على Wallpaper Engine وLively Wallpaper.',role:'وضعت فكرة المشهد وعناصره وألوانه، وبنيته بالكود باستخدام Three.js بمساعدة Claude Code.',note:'تسجيل من المتصفح، بلا صوت.'},
-  en:{t:'Vigil studio: a live scene',l:'A studio scene that runs as an animated desktop wallpaper, in two versions.',d:'A studio room built in code: a slowly moving camera, editing monitors and a live clock and date. Runs on Wallpaper Engine and Lively Wallpaper.',role:'I came up with the scene, its elements and colours, and built it in code with Three.js with help from Claude Code.',note:'Recorded from the browser, no sound.'}},
- {id:'vigil-letters',cat:'three',type:'scene',v:'vigil3d',poster:'vigil3d-poster',st:'complete',tools:'Three.js · WebGL',shots:[S('vigil3d-0','لقطة من المشهد','A still from the scene')],
-  ar:{t:'حروف VIGIL التفاعلية',l:'حروف مجسّمة في واجهة الموقع تتحرك مع المؤشر.',d:'خمسة حروف بخامات مختلفة (كروم، ومطفي، وعاجي) مع ظلال وعناصر طافية، تعمل مباشرة في المتصفح.',role:'حددت شكل الحروف وخاماتها وألوانها، وبنيت المشهد باستخدام Three.js بمساعدة Claude Code.',note:'تسجيل من المتصفح، بلا صوت.'},
-  en:{t:'Interactive VIGIL lettering',l:'Solid letters on the site\'s landing screen that move with the cursor.',d:'Five letters in different materials (chrome, matte and ivory) with shadows and floating elements, running directly in the browser.',role:'I set the shape, materials and colours of the letters, and built the scene with Three.js with help from Claude Code.',note:'Recorded from the browser, no sound.'}},
- {id:'vigil-site',cat:'web',type:'web',v:'vigil',st:'live',link:'https://alarifijabdullah-byte.github.io/vigil-studio/',tools:'HTML · CSS · JavaScript · Three.js · GSAP',
-  shots:[S('vigil-0','الواجهة بحروف ثلاثية الأبعاد','The landing screen with 3D lettering'),S('vigil-1','التعريف بالاستوديو','The studio introduction'),S('vigil-2','الأعمال المختارة','Selected work'),S('vigil-3','قائمة الخدمات','The services list'),S('vigil-4','منهجية العمل','The process section')],
-  ar:{t:'استوديو فيجل',l:'موقع استوديو إبداعي بواجهة ثلاثية الأبعاد وهوية برتقالية جريئة.',idea:'فيجل استوديو إبداعي أديره في الرياض، واحتاج موقعًا يعرّف بخدماته وأعماله بهوية واضحة.',sol:'موقع بالعربية والإنجليزية تتصدره حروف ثلاثية الأبعاد تتحرك مع المؤشر، ثم الخدمات والأعمال ومنهجية العمل، وينتهي بتواصل مباشر عبر واتساب.',role:'حددت اتجاه الهوية والمحتوى، وطوّرت الموقع باستخدام Claude Code.'},
-  en:{t:'Vigil studio',l:'A creative studio site with a 3D landing screen and a bold orange identity.',idea:'Vigil is a creative studio I run in Riyadh, and it needed a site that presents its services and work with a clear identity.',sol:'An Arabic and English site led by 3D lettering that reacts to the cursor, followed by services, work and process, ending in direct contact over WhatsApp.',role:'I set the identity direction and the content, and developed the site with Claude Code.'}},
- {id:'regalex',cat:'web',type:'web',v:'regalex',st:'complete',link:'https://alarifijabdullah-byte.github.io/regalex/',tools:'HTML · CSS · JavaScript · GSAP',
-  shots:[S('regalex-0','الواجهة الرئيسية','The landing screen'),S('regalex-1','قسم الخدمات','The services section'),S('regalex-2','الأسطول','The fleet'),S('regalex-3','خريطة التغطية','The coverage map'),S('regalex-4','لماذا ريجالكس','Why Regalex')],
-  ar:{t:'ريجالكس',l:'موقع لشركة نقل بضائع في الرياض.',idea:'شركة نقل تحتاج حضورًا رقميًا يعرض خدماتها وأسطولها وتغطيتها، ويسهّل طلب عرض السعر.',sol:'موقع بالعربية والإنجليزية بهوية صفراء وكحلية: الخدمات، وأنواع الشاحنات، وخريطة تغطية تنطلق من الرياض، وطلب عرض سعر عبر واتساب.',role:'صممت الهوية البصرية للموقع وبنية صفحاته، وطوّرته باستخدام Claude Code.',note:'تصميم مكتمل معروض على رابط معاينة.'},
-  en:{t:'Regalex',l:'A website for a Riyadh freight company.',idea:'A freight company needed a digital presence that shows its services, fleet and coverage, and makes asking for a quote easy.',sol:'An Arabic and English site in yellow and navy: services, truck types, a coverage map radiating from Riyadh, and quote requests over WhatsApp.',role:'I designed the site\'s visual identity and page structure, and developed it with Claude Code.',note:'A completed design, shown on a preview link.'}},
- {id:'unbox',cat:'web',type:'web',v:'unbox',st:'preview',link:'https://alarifijabdullah-byte.github.io/unbox-riyadh-preview/',tools:'HTML · CSS · JavaScript',
-  shots:[S('unbox-0','الواجهة الرئيسية','The landing screen'),S('unbox-1','اختيار نوع المساحة','Choosing a space type'),S('unbox-2','داخل المكان','Inside the space'),S('unbox-3','قاعات الاجتماعات والفعاليات','Meeting and event rooms'),S('unbox-4','الخاتمة','The closing screen')],
-  ar:{t:'UNBOX الرياض',l:'معاينة تجريبية لموقع مساحات عمل مشتركة ومكاتب خاصة.',idea:'موقع لمساحة عمل يساعد الزائر على اختيار المساحة المناسبة وطلب زيارة بأقل عدد من الخطوات.',sol:'نسخة بالعربية والإنجليزية بأسلوب هادئ: أنواع المساحات مع صورها، وقسم للاجتماعات والفعاليات، ومعلومات الموقع، وطلب زيارة.',role:'صممت الواجهة وتسلسل الأقسام، وطوّرت نسخة المعاينة باستخدام Claude Code.',note:'معاينة تجريبية، وليست موقعًا منشورًا.'},
-  en:{t:'UNBOX Riyadh',l:'A preview build of a site for coworking space and private offices.',idea:'A workspace site that helps a visitor pick the right space and request a visit in as few steps as possible.',sol:'A calm Arabic and English build: space types with their photos, a section for meetings and events, location details and a visit request.',role:'I designed the interface and the flow of sections, and developed the preview build with Claude Code.',note:'A preview build, not a published site.'}},
+ {id:'cv-screening',cat:'auto',type:'story',st:'used',
+  flow:[[{ar:'نموذج التقديم',en:'Application form'}],[{ar:'سحب السيرة آليًا',en:'CV pulled automatically'}],[{ar:'قراءة العربية والإنجليزية والممسوحة',en:'Reads Arabic, English and scans'}],[{ar:'فحص المتطلبات الأساسية',en:'Must-haves checked'}],[{ar:'ترتيب مقابل الوظيفة',en:'Ranked against the role'}],[{ar:'الموارد البشرية تراجع القائمة',en:'HR reviews the shortlist'},1]],
+  ar:{t:'فرز السير الذاتية من نموذج التقديم',l:'قائمة مختصرة جاهزة للمراجعة بدل مجلد من الملفات.',prob:'كان المتقدمون يرسلون سيرهم عبر نموذج إلكتروني، ثم تُنزَّل كل سيرة وتُقرأ يدويًا، بالعربية أو الإنجليزية، وبعضها ممسوح ضوئيًا.',sol:'أداة تسحب كل سيرة من النموذج، وتقرؤها حتى لو كانت ممسوحة، وتستبعد غير المستوفية للمتطلبات الأساسية، ثم ترتّب البقية.',role:'أشرفت على بناء الأداة ضمن عملي في جهة العمل السابقة.',result:'استُخدمت في التوظيف لخمس وظائف، وصارت المراجعة تبدأ من قائمة مختصرة بدل مجلد كامل.',stn:'استُخدمت فعليًا في جهة العمل السابقة عام 2025. لا تُعرض لقطات لأنها أداة داخلية.',
+   before:['تنزيل كل سيرة يدويًا','قراءة بلغتين وملفات ممسوحة','فرز أولي يستهلك وقت المراجعة'],after:['السير تُسحب من النموذج مباشرة','قراءة آلية للغتين والممسوح','مراجعة بشرية لقائمة مرتّبة']},
+  en:{t:'CV screening from the application form',l:'A shortlist ready for review instead of a folder of files.',prob:'Candidates sent their CVs through an online form, then every CV was downloaded and read by hand, in Arabic or English, some of them scanned.',sol:'A tool that pulls each CV out of the form, reads it even when it is scanned, drops the ones missing the role\'s must-haves, and ranks the rest.',role:'I oversaw the build of the tool as part of my work at my previous employer.',result:'It was used in hiring for five roles, and review started from a shortlist instead of a full folder.',stn:'Used in practice at my previous employer in 2025. No screenshots are shown because it is an internal tool.',
+   before:['Every CV downloaded by hand','Two languages and scanned files to read','First-pass sorting eating review time'],after:['CVs pulled straight from the form','Both languages and scans read automatically','A person reviews a ranked list']}},
  {id:'sales-platform',cat:'auto',type:'story',st:'built',cover:'sales-dashboard',
   shots:[S('sales-dashboard','لوحة المبيعات','The sales dashboard'),S('sales-scraper','البحث عن العملاء حسب المدينة والقطاع','Prospect search by city and sector'),S('sales-agent','تحليل الشركة وصياغة الرسائل','Company analysis and drafted messages'),S('sales-crm','مسار المبيعات','The pipeline'),S('sales-inbox','الردود وحجز الاستشارة','Replies and consultation booking')],
   flow:[[{ar:'بحث في الخرائط والأدلة',en:'Search maps and directories'}],[{ar:'تحليل احتياج الشركة',en:'Work out the company\'s need'}],[{ar:'صياغة واتساب وبريد ونص مكالمة',en:'Draft WhatsApp, email and call script'}],[{ar:'إرسال على دفعات ومتابعة',en:'Send in batches and follow up'}],[{ar:'قراءة الردود وحجز الاستشارة',en:'Read replies, book the consultation'}],[{ar:'ملخص نهاية اليوم',en:'End-of-day summary'}]],
@@ -415,86 +435,61 @@ const P=[
    before:['بحث يدوي في الخرائط والأدلة','رسالة تُكتب من الصفر لكل شركة','متابعة موزعة بين القنوات'],after:['قائمة شركات مفلترة بالمدينة والقطاع','مسودات جاهزة لكل شركة','مسار واحد من أول رسالة إلى الحجز']},
   en:{t:'A sales platform that finds its own prospects',l:'From finding a company to booking the consultation, in one path.',prob:'Prospecting by hand means searching maps and business directories, then writing a first message for every company from scratch, then chasing replies across several channels.',sol:'A web platform for a business-services firm that brings search, message drafting and follow-up into one place, and writes in Saudi Arabic.',role:'I defined the workflow and the outreach rules, designed the screens, and built the platform with Claude Code. AI is part of the product itself: it analyses companies and drafts the messages.',result:'There are no documented operating figures yet. The change is qualitative: search, drafting and follow-up sit on one screen instead of separate tools.',stn:'The build is complete and the screens are shown with demo data; the names and figures on them are not real results.',
    before:['Manual search in maps and directories','A message written from scratch per company','Follow-up spread across channels'],after:['A company list filtered by city and sector','Drafts ready for each company','One path from first message to booking']}},
- {id:'cv-screening',cat:'auto',type:'story',st:'used',
-  flow:[[{ar:'نموذج التقديم',en:'Application form'}],[{ar:'سحب السيرة آليًا',en:'CV pulled automatically'}],[{ar:'قراءة العربية والإنجليزية والممسوحة',en:'Reads Arabic, English and scans'}],[{ar:'فحص المتطلبات الأساسية',en:'Must-haves checked'}],[{ar:'ترتيب مقابل الوظيفة',en:'Ranked against the role'}],[{ar:'الموارد البشرية تراجع القائمة',en:'HR reviews the shortlist'},1]],
-  ar:{t:'فرز السير الذاتية من نموذج التقديم',l:'قائمة مختصرة جاهزة للمراجعة بدل مجلد من الملفات.',prob:'كان المتقدمون يرسلون سيرهم عبر نموذج إلكتروني، ثم تُنزَّل كل سيرة وتُقرأ يدويًا، بالعربية أو الإنجليزية، وبعضها ممسوح ضوئيًا.',sol:'أداة تسحب كل سيرة من النموذج، وتقرؤها حتى لو كانت ممسوحة، وتستبعد غير المستوفية للمتطلبات الأساسية، ثم ترتّب البقية.',role:'أشرفت على بناء الأداة ضمن عملي في جهة العمل السابقة.',result:'استُخدمت في التوظيف لخمس وظائف، وصارت المراجعة تبدأ من قائمة مختصرة بدل مجلد كامل.',stn:'استُخدمت فعليًا في جهة العمل السابقة عام 2025. لا تُعرض لقطات لأنها أداة داخلية.',
-   before:['تنزيل كل سيرة يدويًا','قراءة بلغتين وملفات ممسوحة','فرز أولي يستهلك وقت المراجعة'],after:['السير تُسحب من النموذج مباشرة','قراءة آلية للغتين والممسوح','مراجعة بشرية لقائمة مرتّبة']},
-  en:{t:'CV screening from the application form',l:'A shortlist ready for review instead of a folder of files.',prob:'Candidates sent their CVs through an online form, then every CV was downloaded and read by hand, in Arabic or English, some of them scanned.',sol:'A tool that pulls each CV out of the form, reads it even when it is scanned, drops the ones missing the role\'s must-haves, and ranks the rest.',role:'I oversaw the build of the tool as part of my work at my previous employer.',result:'It was used in hiring for five roles, and review started from a shortlist instead of a full folder.',stn:'Used in practice at my previous employer in 2025. No screenshots are shown because it is an internal tool.',
-   before:['Every CV downloaded by hand','Two languages and scanned files to read','First-pass sorting eating review time'],after:['CVs pulled straight from the form','Both languages and scans read automatically','A person reviews a ranked list']}},
  {id:'pmo-reports',cat:'auto',type:'story',st:'used',
   flow:[[{ar:'تقارير المواقع بصيغ مختلفة',en:'Site reports in different formats'}],[{ar:'توحيد الصيغة',en:'One format'}],[{ar:'تجميع كل موقع تحت مشروعه',en:'Each site rolled into its project'}],[{ar:'صفحة واحدة: الإنجاز والحالة والملاحظات',en:'One page: progress, status, open issues'}],[{ar:'تقرير يومي وأسبوعي للإدارة',en:'Daily and weekly report for management'}]],
   ar:{t:'تقرير واحد لثمانية مشاريع',l:'ثمانية مشاريع وأكثر من ثلاثين موقعًا في صفحة واحدة.',prob:'كانت ثمانية مشاريع تُنفَّذ في آنٍ واحد على أكثر من ثلاثين موقعًا، ويرفع كل موقع تقريره بصيغة مختلفة. وكان إعداد التقرير الأسبوعي يتطلب نقلًا يدويًا بين الملفات.',sol:'تقارير يومية وأسبوعية تفاعلية تجمع كل موقع تحت مشروعه، وكل المشاريع في صفحة واحدة، مع نسب الإنجاز والحالة والملاحظات المفتوحة.',role:'بنيت التقارير ضمن عملي في مكتب إدارة المشاريع.',result:'حلّت التقارير التفاعلية محل الملفات الثابتة، وصارت المشاريع الثمانية في مكان واحد.',stn:'استُخدمت فعليًا في جهة العمل السابقة بين 2025 و2026. لا تُعرض لقطات لأن بياناتها داخلية.',
    before:['تقرير بصيغة مختلفة لكل موقع','نقل يدوي بين الملفات','ملفات ثابتة تُرسل للإدارة'],after:['صيغة واحدة لكل المواقع','تجميع حسب المشروع','صفحة تفاعلية واحدة']},
   en:{t:'One report for eight projects',l:'Eight projects and more than thirty sites on a single page.',prob:'Eight projects ran at once across more than thirty sites, and every site sent its report in a different format. Building the weekly report meant copying between files by hand.',sol:'Interactive daily and weekly reports that roll every site into its project and every project onto one page, with progress, status and open issues.',role:'I built the reports as part of my work in the project-management office.',result:'The interactive reports replaced the static files, and all eight projects sat in one place.',stn:'Used in practice at my previous employer between 2025 and 2026. No screenshots are shown because the data is internal.',
-   before:['A different format from every site','Copying between files by hand','Static files sent to management'],after:['One format for all sites','Rolled up by project','A single interactive page']}},
- {id:'outreach-flow',cat:'auto',type:'story',st:'exp',
-  flow:[[{ar:'قائمة الشركات',en:'Company list'}],[{ar:'إعداد الرسالة',en:'Message prepared'}],[{ar:'الإرسال',en:'Sent'}],[{ar:'تسجيل الرسالة والرد',en:'Message and reply logged'}]],
-  ar:{t:'مسار تواصل آلي مع الشركات',l:'رسائل تُعدّ وتُرسل وتُوثَّق في مسار واحد على Make.com.',prob:'في التواصل اليدوي مع الشركات تُعدّ الرسائل وتُرسل واحدة واحدة، ولا يبقى سجل موحّد لما أُرسل ومن ردّ.',sol:'مسار على Make.com يُعدّ رسائل البريد الإلكتروني، ويرسلها، ويسجّل كل رسالة وردّها.',role:'صممت المسار.',result:'لا أرقام موثّقة. التغيّر نوعي: كل رسالة وردّها في سجل واحد.',stn:'تجربة ضمن عملي السابق.',
-   before:['رسائل تُرسل واحدة واحدة','لا سجل موحّد للردود'],after:['إعداد وإرسال آليان','سجل واحد للرسائل والردود']},
-  en:{t:'An automated outreach flow',l:'Messages prepared, sent and logged in one flow on Make.com.',prob:'In manual outreach to companies, messages are prepared and sent one at a time, and no single record remains of what was sent and who replied.',sol:'A flow on Make.com that prepares the emails, sends them, and logs every message with its reply.',role:'I designed the flow.',result:'No documented figures. The change is qualitative: every message and its reply in one record.',stn:'An experiment within my previous role.',
-   before:['Messages sent one at a time','No single record of replies'],after:['Automatic preparation and sending','One record of messages and replies']}},
- {id:'insta',cat:'design',type:'design',st:'final',n:9,
-  ar:{t:'منشورات فيجل على إنستقرام',l:'سلسلة من تسعة منشورات بهوية واحدة.',d:'منشورات تعرّف بخدمات الاستوديو وطريقة العمل معه، بأسلوب بكسلي وألوان الغروب.',role:'تصميم السلسلة.'},
-  en:{t:'Vigil posts for Instagram',l:'A series of nine posts in one identity.',d:'Posts that introduce the studio\'s services and how to work with it, in a pixel style and sunset colours.',role:'Design of the series.'}}
+   before:['A different format from every site','Copying between files by hand','Static files sent to management'],after:['One format for all sites','Rolled up by project','A single interactive page']}}
 ];
 const byId=Object.fromEntries(P.map(p=>[p.id,p]));
 const poster=p=>`media/${p.poster||p.v+'-poster'}.webp`;
 
 
 Object.assign(T,{
-n1:{ar:'الأتمتة',en:'Automation'},n2:{ar:'المواقع',en:'Websites'},n3:{ar:'الأفلام',en:'Films'},
-role:{ar:'خبرة إدارية، وبناء حلول الأتمتة والذكاء الاصطناعي',en:'Administrative experience, building automation and AI solutions'},
-lead:{ar:'أجمع بين الخبرة الإدارية وبناء حلول الأتمتة والذكاء الاصطناعي. أحوّل العمل اليدوي المتكرر إلى أنظمة واضحة يعتمد عليها الفريق.',en:'I combine administrative experience with building automation and AI solutions. I turn repetitive manual work into clear systems a team can rely on.'},
-lead2:{ar:'وإلى جانب ذلك أصمّم المواقع وأنتج أفلامًا ثلاثية الأبعاد. هذه مختارات من الأعمال.',en:'Alongside that I design websites and produce 3D films. This is a selection of the work.'},
-cta:{ar:'استعرض<br>الأعمال ↓',en:'View<br>the work ↓'},
-k3:{ar:'01 — المنصات والأتمتة والذكاء الاصطناعي',en:'01 — Platforms, automation and AI'},
-k2:{ar:'02 — المواقع والتصاميم',en:'02 — Websites and design'},
-k1:{ar:'03 — الموشن والتصميم ثلاثي الأبعاد',en:'03 — Motion and 3D design'},
-h1:{ar:'أفلام ثلاثية الأبعاد',en:'3D films'},h1b:{ar:'مشاهد تفاعلية',en:'Interactive scenes'},
-sub3:{ar:'مشهدان مبنيان بـ Three.js يعملان داخل المتصفح.',en:'Two scenes built with Three.js that run in the browser.'},
-p1:{ar:'أربعة أفلام قصيرة من إنتاج استوديو فيجل، بنسبها الأصلية. اضغط أي فيلم لتشغيله بالصوت.',en:'Four short films produced at Vigil studio, in their original aspect ratios. Press any film to play it with sound.'},
-h4:{ar:'منشورات فيجل',en:'Vigil posts'}
+n1:{ar:'الأعمال',en:'Work'},n2:{ar:'المهارات',en:'Skills'},n3:{ar:'السيرة',en:'CV'},
+role:{ar:'أربط الخبرة الإدارية بحلول الأتمتة والذكاء الاصطناعي لتبسيط العمل اليومي.',en:'I connect administrative experience with automation and AI solutions that simplify everyday work.'},
+hlw:{ar:'الأعمال ↓',en:'Work ↓'},hlc:{ar:'السيرة الذاتية',en:'CV'},
+kw:{ar:'أعمال مختارة',en:'Selected work'},hw:{ar:'مشكلات عمل، وحلولها',en:'Work problems, solved'},
+ks:{ar:'مهارات إضافية',en:'Additional skills'},hs:{ar:'مهارات إبداعية وتقنية',en:'Creative and technical skills'},
+ps:{ar:'إلى جانب عملي في الأتمتة، لديّ إلمام بـBlender والتصميم ثلاثي الأبعاد.',en:'Alongside my automation work, I have a working knowledge of Blender and 3D design.'},
+chip3d:{ar:'التصميم ثلاثي الأبعاد',en:'3D design'},
+skcap:{ar:'«الرياض تتكشّف»: فيلم ثلاثي الأبعاد قصير من إنتاج استوديو فيجل الذي أديره.',en:'“Riyadh Unfolded”: a short 3D film produced at Vigil, the studio I run.'},
+k5:{ar:'نبذة',en:'About'},h5:{ar:'الخلفية ومنهجية العمل',en:'Background and approach'},
+a1:{ar:'بدأت في العمليات الإدارية والموارد البشرية، ثم انتقلت إلى مكتب إدارة المشاريع، حيث كان عملي جمع المعلومات المتفرقة وتحويلها إلى تقارير وقرارات واضحة. ومن هناك بدأت أبني ما يحتاجه العمل: أدوات أتمتة، وتقارير تفاعلية، ومنصات داخلية.',en:'I started in administrative operations and HR, then moved to a project-management office, where my job was to gather scattered information and turn it into clear reports and decisions. That is where I began building what the work needed: automation tools, interactive reports and internal platforms.'},
+vg:{ar:'أسست وأدير <a href="https://alarifijabdullah-byte.github.io/vigil-studio/" target="_blank" rel="noopener">استوديو فيجل ↗</a>، مشروعًا إبداعيًا مستقلًا.',en:'I founded and run <a href="https://alarifijabdullah-byte.github.io/vigil-studio/" target="_blank" rel="noopener">Vigil studio ↗</a>, an independent creative project.'},
+k6:{ar:'الخبرات والتعليم',en:'Experience and education'},h6:{ar:'السيرة الذاتية',en:'CV'},cvcta:{ar:'تواصل معي ←',en:'Get in touch →'},
+e1d:{ar:'بكالوريوس إدارة الأعمال، مسار الإدارة المالية — جامعة شقراء، 2024.',en:'Bachelor of Business Administration, Finance — Shaqra University, 2024.'}
 });
-Object.assign(UI.ar,{pv:'تشغيل الفيلم',mute:'كتم الصوت',unmute:'تشغيل الصوت',silent:'مقطع بلا صوت',open:'فتح الملف مباشرة ↗',verr:'تعذّر تشغيل المقطع هنا.',flowcap:'مسار العمل'});
-Object.assign(UI.en,{pv:'Play the film',mute:'Mute',unmute:'Unmute',silent:'Silent clip',open:'Open the file directly ↗',verr:'The clip could not play here.',flowcap:'The workflow'});
-const ORDER=['sales-platform','cv-screening','pmo-reports','outreach-flow','vigil-site','regalex','unbox','insta','vigil-film','riyadh-unfolded','four-worlds','sixteen-worlds','studio-scene','vigil-letters'];
-P.sort((a,b)=>ORDER.indexOf(a.id)-ORDER.indexOf(b.id));
-CAT.three={ar:'الموشن والتصميم ثلاثي الأبعاد',en:'Motion & 3D design'};CAT.auto={ar:'المنصات والأتمتة والذكاء الاصطناعي',en:'Platforms, automation & AI'};CAT.web={ar:'المواقع والتصاميم',en:'Websites & design'};CAT.design=CAT.web;
+Object.assign(UI.ar,{viewp:'عرض المشروع',tools:'الأدوات',verr:'تعذّر تشغيل المقطع على هذه الشبكة.',open:'فتح الملف مباشرة ↗'});
+Object.assign(UI.en,{viewp:'View project',tools:'Tools',verr:'The clip could not play on this network.',open:'Open the file directly ↗'});
+const KEEP={'cv-screening':{cls:'a',cat:{ar:'الأتمتة',en:'Automation'},tools:{ar:'قراءة ضوئية (OCR) · Claude',en:'OCR · Claude'},
+   ben:{ar:'تحوّل مجلد السير الذاتية إلى قائمة مختصرة جاهزة للمراجعة.',en:'Turns a folder of CVs into a shortlist ready for review.'},
+   mini:[{ar:'سير ذاتية من نموذج التقديم',en:'CVs from the application form'},{ar:'قراءة وفرز آليان',en:'Read and sorted automatically'},{ar:'قائمة مختصرة يراجعها مختص',en:'A shortlist a person reviews'}]},
+ 'sales-platform':{cls:'b',cat:{ar:'حلول الذكاء الاصطناعي',en:'AI solutions'},tools:{ar:'Next.js · Prisma · Claude API · Claude Code',en:'Next.js · Prisma · Claude API · Claude Code'},
+   ben:{ar:'تجمع البحث عن العملاء وصياغة الرسائل والمتابعة في شاشة واحدة.',en:'Brings prospect search, message drafting and follow-up onto one screen.'}},
+ 'pmo-reports':{cls:'c',cat:{ar:'الأنظمة ولوحات المتابعة',en:'Systems and dashboards'},tools:{ar:'تقارير HTML تفاعلية',en:'Interactive HTML reports'},
+   ben:{ar:'تعرض ثمانية مشاريع وأكثر من ثلاثين موقعًا في صفحة واحدة.',en:'Shows eight projects and more than thirty sites on a single page.'},
+   mini:[{ar:'تقارير المواقع بصيغ مختلفة',en:'Site reports in different formats'},{ar:'توحيد وتجميع حسب المشروع',en:'Unified and rolled up by project'},{ar:'صفحة واحدة للإدارة',en:'One page for management'}]}};
+const W=Object.keys(KEEP).map(id=>Object.assign(byId[id],KEEP[id]));
 
-/* ---------- render ---------- */
-const path=p=>`<ol class="path" style="--n:${p.flow.length}"><span class="ln" aria-hidden="true"></span>${p.flow.map(f=>`<li class="${f[1]?'h':''}">${esc(L(f[0]))}${f[1]?`<br><small>${U().human}</small>`:''}</li>`).join('')}</ol>`;
-function tile(p,cls=''){const x=L(p);return `<button type="button" class="tile ${cls}" data-open="${p.id}" data-cursor="${p.type==='film'?'play':'view'}" aria-label="${esc((p.type==='film'?U().pv+': ':'')+x.t)}"><img class="cv" src="${poster(p)}" alt="" loading="lazy"><video class="ph" muted loop playsinline preload="none" data-src="media/${p.v}-prev.mp4" data-auto></video><span class="pb" aria-hidden="true"></span><span class="cap"><b>${esc(x.t)}</b><span>${p.dur?p.dur+' · '+p.ratio:esc(p.tools||'')}</span></span></button>`}
 function render(){
   H.lang=lang;H.dir=lang==='ar'?'rtl':'ltr';document.title=lang==='ar'?'عبدالله العريفي · Abdullah Alarifi':'Abdullah Alarifi · عبدالله العريفي';
   qa('[data-t]').forEach(e=>e.innerHTML=L(T[e.dataset.t]));
   $('lang').textContent=U().lang;$('lang').setAttribute('aria-label',U().langLabel);$('dCopy').textContent=U().copy;$('dX').textContent=U().close;
   $('pic').alt=L(T.name);$('h1').setAttribute('aria-label',L(T.name));
   const w=`<span aria-hidden="true">${L(T.name)} —</span>`;$('mq').innerHTML=w+w+w+w;
-  $('cases').innerHTML=P.filter(p=>p.type==='story').map((p,i)=>{const x=L(p);return `<article class="case"><div class="ctop"><span class="num">0${i+1}</span><h3>${esc(x.t)}</h3><span class="tag">${L(ST[p.st])}</span></div>${p.cover?`<button type="button" class="screen" data-open="${p.id}" data-cursor="view" aria-label="${esc(x.t)}"><img class="cv" src="media/${p.cover}.webp" alt="${esc(L(p.shots[0]))}" loading="lazy" width="1440" height="900"></button>`:''}<div class="board"><div class="cap">${U().flowcap}</div>${path(p)}</div><div class="cbot"><div><h4>${U().problem}</h4><p>${esc(x.prob)}</p></div><div><h4>${U().solution}</h4><p>${esc(x.sol)}</p></div><button type="button" class="go" data-open="${p.id}">${U().read}</button></div></article>`}).join('');
-  $('rows').innerHTML=P.filter(p=>p.type==='web').map(p=>{const x=L(p);return `<button type="button" class="row" data-open="${p.id}" data-peek="${p.id}" data-cursor="view"><h3>${esc(x.t)}</h3><span class="r2"><span class="tag ${p.st==='live'?'on':''}">${L(ST[p.st])}</span><span>${esc(x.l)}</span></span><span class="thumb"><img class="cv" src="${poster(p)}" alt="" loading="lazy"></span></button>`}).join('');
-  $('peek').innerHTML=P.filter(p=>p.type==='web').map(p=>`<img src="${poster(p)}" alt="" data-id="${p.id}" loading="lazy"><video muted loop playsinline preload="none" data-src="media/${p.v}-prev.mp4" data-id="${p.id}"></video>`).join('');
-  $('strip').innerHTML=[...Array(9)].map((_,i)=>`<img src="media/insta-${i+1}.webp" width="900" height="1125" alt="" loading="lazy">`).join('');
-  $('stripBtn').setAttribute('aria-label',L(byId.insta).t);
-  $('wall').innerHTML=P.filter(p=>p.type==='film').map(p=>tile(p,p.cls)).join('');
-  $('duo').innerHTML=P.filter(p=>p.type==='scene').map(p=>tile(p)).join('');
+  $('wgrid').innerHTML=W.map(p=>{const x=L(p);
+    const vis=p.cover?`<button type="button" class="vis" data-open="${p.id}" data-cursor="view" aria-label="${esc(x.t)}"><img class="cv" src="media/${p.cover}.webp" alt="${esc(L(p.shots[0]))}" loading="lazy" width="1440" height="900"></button>`:`<ol class="mini vis" aria-label="${esc(x.t)}">${p.mini.map(m=>`<li>${esc(L(m))}</li>`).join('')}</ol>`;
+    return `<article class="pc ${p.cls}">${vis}<div class="txt"><div class="top"><span class="catl">${L(p.cat)}</span><span class="tag">${L(ST[p.st])}</span></div><h3>${esc(x.t)}</h3><p class="ben">${esc(L(p.ben))}</p><button type="button" class="go" data-open="${p.id}">${U().viewp}</button></div></article>`}).join('');
   setup();
 }
 
-/* silent preview loops: a bonus, never required */
-const D=$('detail');let vio=null;
-function autoVideos(){
-  if(vio)vio.disconnect();
-  if(RM||!('IntersectionObserver' in window))return;
-  vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting&&!D.classList.contains('open')){if(!v.src)v.src=v.dataset.src;const pr=v.play();if(pr)pr.catch(()=>{})}else v.pause()}),{threshold:.35});
-  qa('video[data-auto]').forEach(v=>vio.observe(v));
-}
-
-/* ---------- motion ---------- */
+const D=$('detail');
 let lenis=null,ctx=null,mqDir=-1,first=true;
-if(G&&window.Lenis){lenis=new Lenis({duration:1.15});lenis.on('scroll',ScrollTrigger.update);G.ticker.add(t=>lenis.raf(t*1000));G.ticker.lagSmoothing(0)}
+if(G&&window.Lenis){lenis=new Lenis({duration:1.1});lenis.on('scroll',ScrollTrigger.update);G.ticker.add(t=>lenis.raf(t*1000));G.ticker.lagSmoothing(0)}
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const t=document.querySelector(a.getAttribute('href'));if(!t)return;e.preventDefault();lenis?lenis.scrollTo(t,{offset:0}):t.scrollIntoView({behavior:RM?'auto':'smooth'})});
 function setup(){
-  autoVideos();
   if(!G)return;
   if(ctx)ctx.revert();
   ctx=G.context(()=>{
@@ -505,73 +500,41 @@ function setup(){
     ScrollTrigger.create({onUpdate:s=>{mqDir=s.direction>0?-1:1;x+=mqDir*Math.min(46,Math.abs(s.getVelocity())/55)}});
     G.to('.pic',{yPercent:14,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
     G.to('.mqwrap',{yPercent:-40,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
-    G.from('.intro h2',{opacity:.15,y:30,ease:'none',scrollTrigger:{trigger:'.intro',start:'top 90%',end:'top 45%',scrub:true}});
-    qa('.curve i').forEach(c=>G.fromTo(c,{yPercent:0},{yPercent:c.parentNode.classList.contains('up')?-48:-48,ease:'none',scrollTrigger:{trigger:c.parentNode,start:'top bottom',end:'bottom top',scrub:true}}));
-    qa('.case').forEach(c=>{
-      const s=c.querySelector('.screen img');if(s)G.fromTo(s,{scale:.9,y:40},{scale:1,y:0,ease:'none',scrollTrigger:{trigger:s,start:'top 95%',end:'top 35%',scrub:true}});
-      const ln=c.querySelector('.ln'),li=qa('.path li',c);
-      G.timeline({scrollTrigger:{trigger:c.querySelector('.board'),start:'top 80%',end:'top 30%',scrub:.6}}).fromTo(ln,{scaleX:matchMedia('(max-width:820px)').matches?1:0,scaleY:matchMedia('(max-width:820px)').matches?0:1},{scaleX:1,scaleY:1,ease:'none'},0).fromTo(li,{opacity:.18},{opacity:1,stagger:.6/li.length,duration:.2,ease:'none'},0);
-      G.from(c.querySelector('.ctop'),{opacity:0,y:36,duration:1,ease:'power3.out',scrollTrigger:{trigger:c,start:'top 85%'}});
-    });
-    G.from('.row',{opacity:0,y:50,duration:1,ease:'power3.out',stagger:.1,scrollTrigger:{trigger:'#rows',start:'top 86%'}});
-    const mm=G.matchMedia();
-    mm.add('(min-width:761px)',()=>{
-      [['.f1',-50],['.f2',-180],['.f3',-110],['.f4',-30]].forEach(([s,y])=>G.fromTo(s,{y:-y*.5},{y,ease:'none',scrollTrigger:{trigger:'#wall',start:'top bottom',end:'bottom top',scrub:true}}));
-      const tr=$('strip');G.fromTo(tr,{x:0},{x:()=>-(tr.scrollWidth-innerWidth),ease:'none',scrollTrigger:{trigger:'#stripBtn',start:'top 85%',end:'bottom 10%',scrub:true,invalidateOnRefresh:true}});
-    });
-    G.from('.xp li',{opacity:0,y:30,duration:.8,ease:'power3.out',stagger:.08,scrollTrigger:{trigger:'.xp',start:'top 85%'}});
+    qa('.curve i').forEach(c=>G.fromTo(c,{yPercent:0},{yPercent:-48,ease:'none',scrollTrigger:{trigger:c.parentNode,start:'top bottom',end:'bottom top',scrub:true}}));
+    qa('.pc').forEach((c,i)=>{G.from(c,{opacity:0,y:50,duration:1,ease:'power3.out',delay:(i%2)*.1,scrollTrigger:{trigger:c,start:'top 90%'}});
+      const s=c.querySelector('.vis img');if(s)G.fromTo(s,{scale:1.12},{scale:1,ease:'none',scrollTrigger:{trigger:c,start:'top 95%',end:'top 35%',scrub:true}});
+      const li=qa('.mini li',c);if(li.length)G.from(li,{opacity:0,x:lang==='ar'?24:-24,duration:.7,ease:'power3.out',stagger:.18,scrollTrigger:{trigger:c,start:'top 78%'}})});
+    G.from('.sk>*',{opacity:0,y:40,duration:1,ease:'power3.out',stagger:.12,scrollTrigger:{trigger:'.sk',start:'top 82%'}});
+    G.from('.xp li',{opacity:0,y:30,duration:.8,ease:'power3.out',stagger:.08,scrollTrigger:{trigger:'.xp',start:'top 88%'}});
     return()=>G.ticker.remove(tick);
   });
   first=false;
   ScrollTrigger.refresh();
 }
 addEventListener('load',()=>{if(G)ScrollTrigger.refresh()});
-
-/* cursor label, magnetic buttons, hover preview */
 if(G&&FINE){
   const cur=$('cur'),cx=G.quickTo(cur,'x',{duration:.35,ease:'power3'}),cy=G.quickTo(cur,'y',{duration:.35,ease:'power3'});
-  const pk=$('peek');G.set(pk,{xPercent:-50,yPercent:-50,scale:.6});const px=G.quickTo(pk,'x',{duration:.6,ease:'power3'}),py=G.quickTo(pk,'y',{duration:.6,ease:'power3'});
-  addEventListener('mousemove',e=>{cx(e.clientX);cy(e.clientY);px(e.clientX);py(e.clientY);
+  addEventListener('mousemove',e=>{cx(e.clientX);cy(e.clientY);
     qa('.mag').forEach(m=>{const r=m.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),d=Math.hypot(dx,dy);G.to(m,{x:d<180?dx*.32:0,y:d<180?dy*.32:0,duration:.5,ease:'power3.out',overwrite:'auto'})})},{passive:true});
-  document.addEventListener('mouseover',e=>{
-    const c=e.target.closest('[data-cursor]');if(c){cur.textContent=c.dataset.cursor==='play'?U().play:U().view;G.to(cur,{scale:1,duration:.35,ease:'power3.out'})}else G.to(cur,{scale:0,duration:.25});
-    const r=e.target.closest('[data-peek]');
-    if(r){qa('[data-id]',pk).forEach(v=>{const on=v.dataset.id===r.dataset.peek;v.classList.toggle('on',on);if(v.tagName==='VIDEO'){if(on){if(!v.src)v.src=v.dataset.src;const pr=v.play();if(pr)pr.catch(()=>{})}else v.pause()}});G.to(pk,{opacity:1,scale:1,duration:.45,ease:'power3.out'})}
-    else G.to(pk,{opacity:0,scale:.6,duration:.3});
-  });
+  document.addEventListener('mouseover',e=>{const c=e.target.closest('[data-cursor]');if(c){cur.textContent=U().view;G.to(cur,{scale:1,duration:.35,ease:'power3.out'})}else G.to(cur,{scale:0,duration:.25})});
 }
+/* video: native controls only; a short note appears only if the file fails to load */
+document.addEventListener('error',e=>{const t=e.target;if(t.tagName!=='SOURCE'&&t.tagName!=='VIDEO')return;const st=t.closest('[data-player]');if(!st||st.nextElementSibling?.classList.contains('verr'))return;const v=st.querySelector('video'),m=document.createElement('p');m.className='verr';m.innerHTML=`${U().verr} <a href="${v.currentSrc||v.querySelector('source').src}" target="_blank" rel="noopener">${U().open}</a>`;st.after(m)},true);
 
-/* ---------- project detail ---------- */
 let cur=null,lastFocus=null;
-const player=(p,file,post,o={})=>`<div class="stage ${o.wide?'wide':''}" ${o.main?'id="dStage"':''} data-player><video playsinline preload="metadata" poster="${post}" ${o.silent?'muted loop':''}><source src="media/${file}.mp4" type="video/mp4"></video><button type="button" class="bigplay" aria-label="${esc(U().pv)}"></button></div><div class="vrow">${o.silent?`<span>${U().silent}</span>`:`<button type="button" data-snd>${U().mute}</button><span>${U().sound}</span>`}<a href="media/${file}.mp4" target="_blank" rel="noopener" hidden>${U().open}</a></div>`;
 function body(p){
-  const x=L(p),u=U();let h=`<div class="kick" style="margin-top:8px">${L(CAT[p.cat])}</div><h2 class="dtitle" id="dT">${esc(x.t)}</h2><p class="dline">${esc(x.l)}</p><div class="dmeta"><span class="tag ${p.st==='live'?'on':''}">${L(ST[p.st])}</span>${p.dur?`<span class="tag">${p.dur}</span><span class="tag">${p.ratio}</span>`:''}${p.tools?`<span class="tag">${esc(p.tools)}</span>`:''}</div>`;
-  const shots=()=>p.shots?`<div class="shots" tabindex="0">${p.shots.map(s=>`<figure><img src="${s.src}" alt="${esc(L(s))}" loading="lazy"><figcaption>${esc(L(s))}</figcaption></figure>`).join('')}</div>`:'';
-  if(p.type==='film')h+=player(p,p.v,poster(p),{main:1})+`<div class="blk"><p style="max-width:34em;font-size:clamp(1.1rem,1.8vw,1.6rem)">${esc(x.d)}</p></div>`;
-  if(p.type==='scene')h+=player(p,p.v,poster(p),{main:1,wide:1,silent:1})+(p.extra?`<div style="height:18px"></div>`+player(p,p.extra,`media/${p.extra}-poster.webp`,{wide:1,silent:1}):'')+`<div class="cols c2"><div><h4>${u.idea}</h4><p>${esc(x.d)}</p></div><div><h4>${u.role}</h4><p>${esc(x.role)}</p></div></div>${shots()}`;
-  if(p.type==='web')h+=player(p,p.v,poster(p),{main:1,wide:1,silent:1})+`<div class="cols"><div><h4>${u.idea}</h4><p>${esc(x.idea)}</p></div><div><h4>${u.solution}</h4><p>${esc(x.sol)}</p></div><div><h4>${u.role}</h4><p>${esc(x.role)}</p>${x.note?`<p style="color:var(--mut);font-size:15px;margin-top:8px">${esc(x.note)}</p>`:''}<a class="visit" href="${p.link}" target="_blank" rel="noopener">${u.visit}</a></div></div>${shots()}`;
-  if(p.type==='story')h+=(p.cover?`<div class="stage wide lite" id="dStage"><img src="media/${p.cover}.webp" alt="${esc(L(p.shots[0]))}"></div>`:'')+
-    `<div class="cols c2"><div><h4>01 · ${u.problem}</h4><p>${esc(x.prob)}</p></div><div><h4>02 · ${u.solution}</h4><p>${esc(x.sol)}</p></div></div>
-    <div class="blk"><h4>03 · ${u.how}</h4><div class="board">${path(p)}</div></div>
-    <div class="blk"><div class="ba"><div><b>${u.before}</b><ul>${x.before.map(b=>`<li>${esc(b)}</li>`).join('')}</ul></div><div><b>${u.after}</b><ul>${x.after.map(b=>`<li>${esc(b)}</li>`).join('')}</ul></div></div></div>
-    <div class="cols"><div><h4>04 · ${u.role}</h4><p>${esc(x.role)}</p></div><div><h4>05 · ${u.result}</h4><p>${esc(x.result)}</p></div><div><h4>06 · ${u.status}</h4><p>${esc(x.stn)}</p></div></div>${shots()}`;
-  if(p.type==='design')h+=`<p style="color:var(--mut);max-width:40em">${esc(x.d)} ${u.role}: ${esc(x.role)}</p><div class="shots tall" tabindex="0" id="dStage">${[...Array(p.n)].map((_,i)=>`<figure><img src="media/insta-${i+1}.webp" alt="${esc(x.t)} ${i+1}" loading="lazy"></figure>`).join('')}</div>`;
-  const n=P[(P.indexOf(p)+1)%P.length];
+  const x=L(p),u=U();
+  let h=`<div class="kick" style="margin-top:8px">${L(p.cat)}</div><h2 class="dtitle" id="dT">${esc(x.t)}</h2><p class="dline">${esc(L(p.ben))}</p><div class="dmeta"><span class="tag">${L(ST[p.st])}</span></div>`;
+  if(p.cover)h+=`<div class="stage wide lite" id="dStage"><img src="media/${p.cover}.webp" alt="${esc(L(p.shots[0]))}"></div>`;
+  h+=`<div class="dgrid"><div><h4>${u.problem}</h4><p>${esc(x.prob)}</p></div><div><h4>${u.solution}</h4><p>${esc(x.sol)}</p></div><div><h4>${u.role}</h4><p>${esc(x.role)}</p></div><div><h4>${u.tools}</h4><p>${esc(L(p.tools))}</p></div><div class="w"><h4>${u.result}</h4><p>${esc(x.result)}</p></div></div><p class="dnote">${esc(x.stn)}</p>`;
+  if(p.shots)h+=`<div class="shots" tabindex="0">${p.shots.slice(1).map(s=>`<figure><img src="${s.src}" alt="${esc(L(s))}" loading="lazy"><figcaption>${esc(L(s))}</figcaption></figure>`).join('')}</div>`;
+  const n=W[(W.indexOf(p)+1)%W.length];
   h+=`<button type="button" class="dnext" data-open="${n.id}"><span><small>${u.next}</small><b>${esc(L(n).t)}</b></span><span aria-hidden="true" style="font-size:2.4rem">${lang==='ar'?'←':'→'}</span></button>`;
   return h;
 }
-/* a real play button: pressing it always calls play() inside the tap itself */
-function playIn(st){const v=st.querySelector('video');if(!v)return;const pr=v.play();st.classList.add('playing');v.controls=true;if(pr)pr.catch(()=>{st.classList.remove('playing')})}
-D.addEventListener('click',e=>{
-  const bp=e.target.closest('.bigplay');if(bp){playIn(bp.parentNode);return}
-  const s=e.target.closest('[data-snd]');if(s){const v=s.closest('.vrow').previousElementSibling.querySelector('video');v.muted=!v.muted;s.textContent=v.muted?U().unmute:U().mute}
-});
-D.addEventListener('error',e=>{if(e.target.tagName==='SOURCE'||e.target.tagName==='VIDEO'){const st=e.target.closest('[data-player]');if(!st)return;st.classList.remove('playing');const row=st.nextElementSibling,a=row.querySelector('a');a.hidden=false;if(!row.querySelector('.verr')){const m=document.createElement('span');m.className='verr';m.textContent=U().verr;row.prepend(m)}}},true);
-D.addEventListener('pause',e=>{if(e.target.tagName==='VIDEO'&&e.target.currentTime===0)e.target.closest('[data-player]')?.classList.remove('playing')},true);
-D.addEventListener('volumechange',e=>{const b=e.target.closest('[data-player]')?.nextElementSibling.querySelector('[data-snd]');if(b)b.textContent=e.target.muted?U().unmute:U().mute},true);
-function fill(p){qa('video',D).forEach(v=>v.pause());cur=p;$('dCat').textContent=L(CAT[p.cat]);$('dBody').innerHTML=body(p);D.classList.add('open');D.scrollTop=0;document.body.style.overflow='hidden';if(lenis)lenis.stop();qa('main video').forEach(v=>v.pause())}
+function fill(p){cur=p;$('dCat').textContent=L(p.cat);$('dBody').innerHTML=body(p);D.classList.add('open');D.scrollTop=0;document.body.style.overflow='hidden';if(lenis)lenis.stop();$('skv').pause()}
 function openP(id,src,push){
-  const p=byId[id];if(!p)return;
+  const p=byId[id];if(!p||!W.includes(p))return;
   const was=D.classList.contains('open');
   if(!was)lastFocus=document.activeElement;
   if(push&&location.hash!=='#p-'+id){try{history.pushState(null,'','#p-'+id)}catch(e){location.hash='p-'+id}}
@@ -579,31 +542,29 @@ function openP(id,src,push){
   if(G&&img&&!was){
     const r=img.getBoundingClientRect(),g=document.createElement('img');g.src=img.currentSrc||img.src;g.className='ghost-fly';
     Object.assign(g.style,{left:r.left+'px',top:r.top+'px',width:r.width+'px',height:r.height+'px'});document.body.append(g);
-    fill(p);if(p.type==='film'&&src.classList.contains('tile'))playIn($('dStage'));
-    G.set(D,{opacity:0});const st=$('dStage'),t=(st||D).getBoundingClientRect();
-    G.to(g,{left:t.left,top:Math.max(t.top,0),width:t.width,height:Math.min(t.height||innerHeight*.6,innerHeight),duration:.8,ease:'power3.inOut'});
+    fill(p);G.set(D,{opacity:0});const t=$('dStage').querySelector('img').getBoundingClientRect();
+    G.to(g,{left:t.left,top:Math.max(t.top,0),width:t.width,height:t.height,duration:.8,ease:'power3.inOut'});
     G.to(D,{opacity:1,duration:.4,delay:.5,onComplete:()=>{G.to(g,{opacity:0,duration:.25,onComplete:()=>g.remove()});D.focus()}});
     G.from('#dBody>:not(.stage)',{y:50,opacity:0,duration:.9,ease:'power3.out',stagger:.05,delay:.55});
   }else if(G){
     const v=$('veil');G.timeline().set(v,{y:'101%'}).to(v,{y:'0%',duration:.5,ease:'power3.inOut'}).add(()=>{fill(p);G.set(D,{opacity:1,y:0});D.focus()}).to(v,{y:'-101%',duration:.55,ease:'power3.inOut'}).from('#dBody>*',{y:50,opacity:0,duration:.8,ease:'power3.out',stagger:.05},'-=.35');
-  }else{fill(p);if(p.type==='film'&&src&&src.classList.contains('tile'))playIn($('dStage'));D.focus()}
+  }else{fill(p);D.focus()}
 }
 function closeP(){
   if(!D.classList.contains('open'))return;
-  qa('video',D).forEach(v=>v.pause());
-  const done=()=>{D.classList.remove('open');$('dBody').innerHTML='';cur=null;document.body.style.overflow='';if(lenis)lenis.start();if(G)G.set(D,{clearProps:'opacity,transform'});autoVideos();if(lastFocus&&document.contains(lastFocus))lastFocus.focus()};
+  const done=()=>{D.classList.remove('open');$('dBody').innerHTML='';cur=null;document.body.style.overflow='';if(lenis)lenis.start();if(G)G.set(D,{clearProps:'opacity,transform'});if(lastFocus&&document.contains(lastFocus))lastFocus.focus()};
   if(location.hash.startsWith('#p-')){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
   G?G.to(D,{opacity:0,y:40,duration:.35,ease:'power2.in',onComplete:done}):done();
 }
-document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(!b)return;e.preventDefault();openP(b.dataset.open,D.contains(b)?null:(b.closest('.case')&&!b.classList.contains('screen')?b.closest('.case'):b),true)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(!b)return;e.preventDefault();openP(b.dataset.open,D.contains(b)?null:b.closest('.pc'),true)});
 $('dX').onclick=closeP;
 addEventListener('keydown',e=>{if(!D.classList.contains('open'))return;if(e.key==='Escape'){closeP();return}
-  if(e.key==='Tab'){const f=qa('button,a[href],video[controls],[tabindex="0"]',D).filter(x=>x.offsetParent);if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&(document.activeElement===a||document.activeElement===D)){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
+  if(e.key==='Tab'){const f=qa('button,a[href],[tabindex="0"]',D).filter(x=>x.offsetParent);if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&(document.activeElement===a||document.activeElement===D)){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
 let tt;const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2200)};
 $('dCopy').onclick=()=>{try{navigator.clipboard.writeText(location.href).then(()=>toast(U().copied),()=>toast(U().copyFail))}catch(e){toast(U().copyFail)}};
-function route(){const h=location.hash;if(h.startsWith('#p-')&&byId[h.slice(3)]){if(!cur||cur.id!==h.slice(3))openP(h.slice(3),null,false)}else if(D.classList.contains('open'))closeP()}
+function route(){const h=location.hash;if(h.startsWith('#p-')&&KEEP[h.slice(3)]){if(!cur||cur.id!==h.slice(3))openP(h.slice(3),null,false)}else if(D.classList.contains('open'))closeP()}
 addEventListener('hashchange',route);addEventListener('popstate',route);
-$('lang').onclick=()=>{lang=lang==='ar'?'en':'ar';try{localStorage.setItem('aa-lang',lang)}catch(e){}render();if(cur){$('dCat').textContent=L(CAT[cur.cat]);$('dBody').innerHTML=body(cur)}};
+$('lang').onclick=()=>{lang=lang==='ar'?'en':'ar';try{localStorage.setItem('aa-lang',lang)}catch(e){}render();if(cur){$('dCat').textContent=L(cur.cat);$('dBody').innerHTML=body(cur)}};
 
 render();route();
 })();

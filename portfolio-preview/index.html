@@ -66,7 +66,7 @@ html[lang=en] .role::before{content:"↘"}
 .mq{display:flex;width:max-content;font-weight:500;font-size:clamp(4.6rem,17vw,16rem);line-height:1.35;white-space:nowrap;will-change:transform;color:var(--ivory);text-shadow:0 2px 40px rgba(16,18,22,.22)}
 html[lang=en] .mq{line-height:1.05;padding-bottom:.12em}
 .mq span{padding-inline:.22em}
-@media (max-width:760px){.pic{height:72%;}.role{top:86px;inset-inline:var(--pad);max-width:none;font-size:1.15rem}.role::before{display:none}.loc{display:none}}
+@media (max-width:760px){.hero{height:calc(100vw + 240px);min-height:0}.pic{height:auto;width:100vw;-webkit-mask-image:none;mask-image:none}.role{top:86px;inset-inline:var(--pad);max-width:none;font-size:1.15rem}.role::before{display:none}.loc{display:none}}
 
 /* intro */
 .intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,6vw,110px);align-items:start}
@@ -310,9 +310,9 @@ html[lang=en] .pc h3{line-height:1.1}
 .mqwrap{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);inset:auto auto 0 0}
 .pic .cut{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
 .orbit{position:absolute;left:50%;top:78%;width:0;height:0;perspective:calc(var(--r,200px)*5);-webkit-perspective:calc(var(--r,200px)*5);pointer-events:none}
-.orbit span{position:absolute;left:calc(var(--r)*-.42);top:calc(var(--r)*-.2);width:calc(var(--r)*.84);height:calc(var(--r)*.4);display:grid;place-items:center;font-weight:600;font-size:calc(var(--r)*.25);line-height:1;white-space:nowrap;color:var(--blue);will-change:transform;text-shadow:0 1px 0 rgba(255,255,255,.55),0 10px 26px rgba(16,18,22,.28)}
+.orbit span{position:absolute;left:calc(var(--r)*-.42);top:calc(var(--r)*-.2);width:calc(var(--r)*.84);height:calc(var(--r)*.4);display:grid;place-items:center;font-weight:600;font-size:calc(var(--r)*.25);line-height:1;white-space:nowrap;color:var(--ink);will-change:transform;text-shadow:0 1px 0 rgba(255,255,255,.35)}
 html[lang=en] .orbit span{font-size:calc(var(--r)*.155);letter-spacing:.04em}
-.orbit.back span{color:var(--ink);opacity:.42;text-shadow:none}
+.orbit.back span{color:#fff;opacity:.95;text-shadow:0 2px 3px rgba(16,18,22,.35),0 6px 26px rgba(16,18,22,.45)}
 
 .dmore{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin-top:clamp(28px,4vw,60px)}
 .dmore section{border:1px solid var(--line,rgba(127,127,127,.28));border-radius:14px;padding:clamp(16px,2vw,26px);min-width:0}
@@ -507,10 +507,10 @@ const KEEP={'cv-screening':{cls:'a',cover:'cv-0',demo:'media/cv-demo.html',shots
 const W=Object.keys(KEEP).map(id=>Object.assign(byId[id],KEEP[id]));
 
 let orbDir=1,orbA=-22,orbR=200;
-function orbSize(){const p=document.querySelector('.pic');orbR=Math.min(p.clientWidth*.41,innerWidth*.5);p.style.setProperty('--r',orbR+'px')}
-function orbDraw(){[['of',0],['ob',1]].forEach(([id,back])=>{const k=$(id).children;for(let i=0;i<k.length;i++){const a=orbDir*i*45+orbA,c=Math.cos(a*Math.PI/180),show=back?c<-.04:c>.04;k[i].style.visibility=show?'visible':'hidden';if(show)k[i].style.transform=`rotateX(-11deg) rotateY(${a}deg) translateZ(${orbR}px)${back?' rotateY(180deg)':''}`}})}
+function orbSize(){const p=document.querySelector('.pic');orbR=Math.min(p.clientWidth*(innerWidth<=760?.5:.43),innerWidth*.5);p.style.setProperty('--r',orbR+'px')}
+function orbDraw(){[['of',0],['ob',1]].forEach(([id,back])=>{const k=$(id).children;for(let i=0;i<k.length;i++){const a=orbDir*i*45+orbA,c=Math.cos(a*Math.PI/180),show=back?c<-.04:c>.04;k[i].style.visibility=show?'visible':'hidden';if(show)k[i].style.transform=`rotateX(-16deg) rotateY(${a}deg) translateZ(${orbR}px)${back?' rotateY(180deg)':''}`}})}
 addEventListener('resize',()=>{orbSize();orbDraw()});
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches){let t0=0;const step=t=>{if(t0&&!document.hidden)orbA=(orbA+(t-t0)*.014)%360;t0=t;orbDraw();requestAnimationFrame(step)};requestAnimationFrame(step)}
+{const sp=matchMedia('(prefers-reduced-motion:reduce)').matches?.012:.03;let t0=0;const step=t=>{if(t0)orbA=(orbA+Math.min(t-t0,60)*sp)%360;t0=t;orbDraw();requestAnimationFrame(step)};requestAnimationFrame(step)}
 function render(){
   H.lang=lang;H.dir=lang==='ar'?'rtl':'ltr';document.title=lang==='ar'?'عبدالله العريفي · Abdullah Alarifi':'Abdullah Alarifi · عبدالله العريفي';
   qa('[data-t]').forEach(e=>e.innerHTML=L(T[e.dataset.t]));
